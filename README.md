@@ -46,7 +46,7 @@ Projects for these parts are listed in [docs/project-sequence.md](docs/project-s
   - [x] Lab 1: Reverse string in place (`labs/part-01/reverse_string_starter.c`)
   - [x] Lab 2: CSV line parser (`labs/part-01/sample_contacts.csv`)
   - [x] Lab 3: Enum state machine
-  - [ ] Project 5: Contact Card Manager
+  - [x] Project 5: Contact Card Manager
   - [ ] Project 6: Word Counter CLI
   - [ ] Exit criteria signed off
 - [ ] 1.5 — Basic Debugging and Git Fundamentals
