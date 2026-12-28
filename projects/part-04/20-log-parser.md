@@ -15,7 +15,7 @@ Parse Apache-style combined log lines and produce summary statistics.
 
 Fields: host, ident (`-`), user, timestamp in brackets, request in quotes, status, size.
 
-Test file: [labs/part-04/testdata/sample.log](../../labs/part-04/testdata/sample.log)
+Test file: [labs/part-04/m4.1-file-io/project20-log-parser/testdata/sample.log](../../labs/part-04/m4.1-file-io/project20-log-parser/testdata/sample.log)
 
 ## Usage
 
@@ -56,4 +56,4 @@ status_5xx: 5
 
 ## Starter
 
-Parse one line in [labs/part-04/log_parse_starter.c](../../labs/part-04/log_parse_starter.c)
+Parse one line in [labs/part-04/m4.1-file-io/project20-log-parser/log_parse_starter.c](../../labs/part-04/m4.1-file-io/project20-log-parser/log_parse_starter.c)

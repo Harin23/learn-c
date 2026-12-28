@@ -71,7 +71,7 @@ echo "1 2 3 4 5" | ./darray
 
 ## Starter
 
-Optional: [labs/part-02/darray_starter/](../../labs/part-02/darray_starter/)
+Optional: [labs/part-02/m2.2-dynamic-memory/project9-dynamic-array/](../../labs/part-02/m2.2-dynamic-memory/project9-dynamic-array/)
 
 ## Extension (Optional)
 

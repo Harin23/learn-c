@@ -10,7 +10,7 @@ Analyze kernel boot messages from your current system (host or VM) and map them 
 ## Prerequisites
 
 - Part 7 Project 40 notes (syscall trace) for comparison
-- Worksheet [8.1-boot-log-analysis.md](../../labs/part-08/worksheets/8.1-boot-log-analysis.md)
+- Worksheet [8.1-boot-log-analysis.md](../../labs/part-08/m8.1-kernel-architecture/8.1-boot-log-analysis.md)
 
 ## Deliverable: `BOOT_ANALYSIS.md`
 
@@ -66,7 +66,7 @@ Two paragraphs: how boot-time init relates to the runtime syscall path you trace
 
 ## Worksheet
 
-[labs/part-08/worksheets/8.1-boot-log-analysis.md](../../labs/part-08/worksheets/8.1-boot-log-analysis.md)
+[labs/part-08/m8.1-kernel-architecture/8.1-boot-log-analysis.md](../../labs/part-08/m8.1-kernel-architecture/8.1-boot-log-analysis.md)
 
 ## Note
 

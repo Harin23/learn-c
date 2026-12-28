@@ -10,8 +10,8 @@ Implement a loadable kernel module exposing a fixed-size circular buffer through
 ## Prerequisites
 
 - Module 9.1 complete
-- Starter: [labs/part-09/chardev-buffer/](../../labs/part-09/chardev-buffer/)
-- Test tools: [test_read.c](../../labs/part-09/user-tools/test_read.c), [test_write.c](../../labs/part-09/user-tools/test_write.c)
+- Starter: [labs/part-09/m9.2-character-devices/lab3-chardev-buffer/](../../labs/part-09/m9.2-character-devices/lab3-chardev-buffer/)
+- Test tools: [test_read.c](../../labs/part-09/m9.2-character-devices/user-tools/test_read.c), [test_write.c](../../labs/part-09/m9.2-character-devices/user-tools/test_write.c)
 
 ## Requirements
 
@@ -60,4 +60,4 @@ sudo chmod 666 /dev/learn_buffer   # lab VM only
 
 ## Worksheet
 
-[9.2-chardev-walkthrough.md](../../labs/part-09/worksheets/9.2-chardev-walkthrough.md)
+[9.2-chardev-walkthrough.md](../../labs/part-09/m9.2-character-devices/9.2-chardev-walkthrough.md)

@@ -47,7 +47,7 @@ Submit 20 jobs printing thread id and job number; shutdown cleanly.
 
 ## Starter
 
-[labs/part-05/tpool_starter/](../../labs/part-05/tpool_starter/)
+[labs/part-05/m5.4-pthreads-advanced/lab3-thread-pool/](../../labs/part-05/m5.4-pthreads-advanced/lab3-thread-pool/)
 
 ## Extension (Optional)
 

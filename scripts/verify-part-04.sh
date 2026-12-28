@@ -45,21 +45,21 @@ compile() {
 	fi
 }
 
-compile "$LABS/copy_starter.c" copy
-compile "$LABS/listdir_starter.c" listdir
-compile "$LABS/log_parse_starter.c" log_parse
-compile "$LABS/proc_self_starter.c" proc_self
-compile "$LABS/proc_stat_starter.c" proc_stat
-compile "$LABS/signal_starter.c" signal
-compile "$LABS/pthread_hello_starter.c" pthread_hello "-pthread"
-compile "$LABS/pthread_counter_starter.c" pthread_counter "-pthread"
-compile "$LABS/termios_starter.c" termios
-compile "$LABS/pipe_starter.c" pipe
+compile "$LABS/m4.1-file-io/lab1-posix-copy/copy_starter.c" copy
+compile "$LABS/m4.1-file-io/lab2-directory-listing/listdir_starter.c" listdir
+compile "$LABS/m4.1-file-io/project20-log-parser/log_parse_starter.c" log_parse
+compile "$LABS/m4.2-processes-signals/lab1-proc-self/proc_self_starter.c" proc_self
+compile "$LABS/m4.2-processes-signals/lab2-proc-stat/proc_stat_starter.c" proc_stat
+compile "$LABS/m4.2-processes-signals/lab3-sigint/signal_starter.c" signal
+compile "$LABS/m4.3-threads/lab1-pthread-hello/pthread_hello_starter.c" pthread_hello "-pthread"
+compile "$LABS/m4.3-threads/lab2-race-condition/pthread_counter_starter.c" pthread_counter "-pthread"
+compile "$LABS/m4.3-threads/project24-text-editor/termios_starter.c" termios
+compile "$LABS/m4.4-ipc/lab1-pipe/pipe_starter.c" pipe
 
-if make -C "$LABS/shm_starter" clean all >/dev/null 2>&1; then
-	ok "shm_starter builds"
+if make -C "$LABS/m4.4-ipc/lab2-shared-memory" clean all >/dev/null 2>&1; then
+	ok "lab2-shared-memory builds"
 else
-	fail "shm_starter build failed"
+	fail "lab2-shared-memory build failed"
 fi
 
 echo ""

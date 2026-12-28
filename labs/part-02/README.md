@@ -4,14 +4,14 @@ Hands-on starter code for Part 2 modules.
 
 | Lab | File/Directory | Module |
 |-----|----------------|--------|
-| Pointer basics | [pointer_basics_starter.c](pointer_basics_starter.c) | 2.1 |
-| Swap fix | [swap_starter.c](swap_starter.c) | 2.1 |
-| Grow array | [grow_array_starter.c](grow_array_starter.c) | 2.2 |
-| Memory addresses | [memory_addresses_starter.c](memory_addresses_starter.c) | 2.3 |
-| Function pointer calc | [fn_ptr_calc_starter.c](fn_ptr_calc_starter.c) | 2.4 |
-| Buffer overflow demo | [buffer_overflow_demo.c](buffer_overflow_demo.c) | 2.5 |
-| Dynamic array starter | [darray_starter/](darray_starter/) | 2.2 |
-| Leaky program (Valgrind) | [leaky/](leaky/) | 2.5 |
+| Pointer basics | [m2.1-pointers/lab1-pointer-basics/pointer_basics_starter.c](m2.1-pointers/lab1-pointer-basics/pointer_basics_starter.c) | 2.1 |
+| Swap fix | [m2.1-pointers/lab2-swap/swap_starter.c](m2.1-pointers/lab2-swap/swap_starter.c) | 2.1 |
+| Grow array | [m2.2-dynamic-memory/lab2-grow-array/grow_array_starter.c](m2.2-dynamic-memory/lab2-grow-array/grow_array_starter.c) | 2.2 |
+| Dynamic array starter | [m2.2-dynamic-memory/project9-dynamic-array/](m2.2-dynamic-memory/project9-dynamic-array/) | 2.2 |
+| Memory addresses | [m2.3-memory-layout/lab1-memory-addresses/memory_addresses_starter.c](m2.3-memory-layout/lab1-memory-addresses/memory_addresses_starter.c) | 2.3 |
+| Function pointer calc | [m2.4-function-pointers/lab1-fn-ptr-calc/fn_ptr_calc_starter.c](m2.4-function-pointers/lab1-fn-ptr-calc/fn_ptr_calc_starter.c) | 2.4 |
+| Leaky program (Valgrind) | [m2.5-memory-debugging/lab2-leaky/](m2.5-memory-debugging/lab2-leaky/) | 2.5 |
+| Buffer overflow demo | [m2.5-memory-debugging/lab3-watchpoint/buffer_overflow_demo.c](m2.5-memory-debugging/lab3-watchpoint/buffer_overflow_demo.c) | 2.5 |
 
 Verify your environment:
 

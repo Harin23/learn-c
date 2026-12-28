@@ -9,7 +9,7 @@ Every example and output below was compiled and run with GCC 15.2 (`-std=c23 -Wa
 | Project 5 needs | Done in |
 |---|---|
 | `typedef struct`, array of structs | CSV lab (`Person personArray[MAX_LINES]`), Project 3 (`Stats`) |
-| `typedef enum` + `switch` without `default:` | Lab 3 + [its notes](../../labs/part-01/enum_state_machine/notes.md) |
+| `typedef enum` + `switch` without `default:` | Lab 3 + [its notes](../../labs/part-01/m1.4-arrays-structs/lab3-enum-state-machine/notes.md) |
 | Menu loop, safe number input (`fgets` + `strtol`, range + `p_err` checks) | Project 3 `read_number_in_range`, reusable for the menu choice and age |
 | Bounded copy `strncpy(..., MAX-1)` | CSV lab |
 | Draining an overlong line | CSV lab `fgetc` loop |

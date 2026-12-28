@@ -147,4 +147,4 @@ Passing this project (≥80 rubric points) plus all module exit checklists compl
 
 ## Starter Template
 
-Optional starter files: [labs/part-01/gradebook_starter/](../../labs/part-01/gradebook_starter/)
+Optional starter files: [labs/part-01/m1.5-debugging-git/project7-gradebook/](../../labs/part-01/m1.5-debugging-git/project7-gradebook/)

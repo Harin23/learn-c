@@ -48,4 +48,4 @@ echo -e "a\nb\na" | ./ppl 'grep a' 'wc -l'    # expect 2
 
 ## Starter
 
-[labs/part-05/pipe_fork_starter.c](../../labs/part-05/pipe_fork_starter.c)
+[labs/part-05/m5.3-pipes/lab1-pipe-fork/pipe_fork_starter.c](../../labs/part-05/m5.3-pipes/lab1-pipe-fork/pipe_fork_starter.c)

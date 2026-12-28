@@ -54,7 +54,7 @@ map_size map
 
 Or run word-frequency mode on a test file:
 
-[labs/part-03/testdata/words.txt](../../labs/part-03/testdata/words.txt)
+[labs/part-03/m3.2-hash-tables/lab4-word-frequency/testdata/words.txt](../../labs/part-03/m3.2-hash-tables/lab4-word-frequency/testdata/words.txt)
 
 ## Rubric
 
@@ -70,7 +70,7 @@ Or run word-frequency mode on a test file:
 
 ## Starter
 
-[labs/part-03/hashmap_starter/](../../labs/part-03/hashmap_starter/)
+[labs/part-03/m3.2-hash-tables/lab3-hash-map/](../../labs/part-03/m3.2-hash-tables/lab3-hash-map/)
 
 ## Extension (Optional)
 

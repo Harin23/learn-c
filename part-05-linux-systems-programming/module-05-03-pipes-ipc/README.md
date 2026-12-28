@@ -32,13 +32,13 @@ By the end of this module you will be able to:
 
 Parent writes message; child reads and prints.
 
-Starter: [labs/part-05/pipe_fork_starter.c](../../labs/part-05/pipe_fork_starter.c)
+Starter: [labs/part-05/m5.3-pipes/lab1-pipe-fork/pipe_fork_starter.c](../../labs/part-05/m5.3-pipes/lab1-pipe-fork/pipe_fork_starter.c)
 
 ### Lab 2: dup2 Redirect
 
 Redirect stdout to pipe or file; run printf; verify reader receives output.
 
-Starter: [labs/part-05/dup2_starter.c](../../labs/part-05/dup2_starter.c)
+Starter: [labs/part-05/m5.3-pipes/lab2-dup2/dup2_starter.c](../../labs/part-05/m5.3-pipes/lab2-dup2/dup2_starter.c)
 
 ### Lab 3: Two-Process Pipeline
 

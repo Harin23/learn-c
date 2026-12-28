@@ -52,7 +52,7 @@ Draft cover letter + export a **practice** one-line doc fix series with `git for
 
 ### Lab 4: Submission Plan Worksheet
 
-Worksheet: [labs/part-11/worksheets/11.2-upstream-submission-plan.md](../../labs/part-11/worksheets/11.2-upstream-submission-plan.md)
+Worksheet: [labs/part-11/m11.2-contribution-process/11.2-upstream-submission-plan.md](../../labs/part-11/m11.2-contribution-process/11.2-upstream-submission-plan.md)
 
 ## Module Report
 

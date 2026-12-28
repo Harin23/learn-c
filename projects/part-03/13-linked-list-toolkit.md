@@ -61,7 +61,7 @@ void  list_print(const List *list);            /* format: [1 -> 2 -> 3] */
 
 ## Starter
 
-[labs/part-03/list_starter/](../../labs/part-03/list_starter/)
+[labs/part-03/m3.1-lists-stacks-queues/lab2-linked-list/](../../labs/part-03/m3.1-lists-stacks-queues/lab2-linked-list/)
 
 ## Extension (Optional)
 

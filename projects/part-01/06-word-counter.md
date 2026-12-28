@@ -38,8 +38,8 @@ Implement a simplified version of the Unix `wc` utility that counts lines, words
 
 Test files provided:
 
-- [labs/part-01/testdata/simple.txt](../../labs/part-01/testdata/simple.txt)
-- [labs/part-01/testdata/multiline.txt](../../labs/part-01/testdata/multiline.txt)
+- [labs/part-01/m1.4-arrays-structs/project6-word-counter/testdata/simple.txt](../../labs/part-01/m1.4-arrays-structs/project6-word-counter/testdata/simple.txt)
+- [labs/part-01/m1.4-arrays-structs/project6-word-counter/testdata/multiline.txt](../../labs/part-01/m1.4-arrays-structs/project6-word-counter/testdata/multiline.txt)
 
 ## Rubric
 
@@ -56,8 +56,8 @@ Test files provided:
 
 ```bash
 gcc -Wall -Wextra -std=c11 -o wc_clone wc_clone.c
-./wc_clone labs/part-01/testdata/simple.txt
-wc labs/part-01/testdata/simple.txt
+./wc_clone labs/part-01/m1.4-arrays-structs/project6-word-counter/testdata/simple.txt
+wc labs/part-01/m1.4-arrays-structs/project6-word-counter/testdata/simple.txt
 # Compare outputs
 ```
 

@@ -13,6 +13,6 @@ Projects for Part 4 — Linux User-Space Development.
 | 25 | Producer-consumer | 4.4 | [25-producer-consumer.md](25-producer-consumer.md) |
 | 26 | Library demo (capstone) | 4.6 | [26-library-demo.md](26-library-demo.md) |
 
-Module 4.5 skills: [makefile lab](../../labs/part-04/makefile_lab/).
+Module 4.5 skills: [makefile lab](../../labs/part-04/m4.5-build-systems/lab2-multi-binary/).
 
 See [docs/project-sequence.md](../docs/project-sequence.md) for the full roadmap.

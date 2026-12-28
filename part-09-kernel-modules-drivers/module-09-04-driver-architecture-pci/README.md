@@ -35,13 +35,13 @@ In VM: `lspci -nn`; pick one device; list sysfs path and `driver` symlink if bou
 
 ### Lab 2: PCI Driver Trace Worksheet
 
-Worksheet: [labs/part-09/worksheets/9.4-pci-driver-trace.md](../../labs/part-09/worksheets/9.4-pci-driver-trace.md)
+Worksheet: [labs/part-09/m9.4-pci-drivers/9.4-pci-driver-trace.md](../../labs/part-09/m9.4-pci-drivers/9.4-pci-driver-trace.md)
 
 Trace one bound device to in-tree driver source file.
 
 ### Lab 3: pci-skeleton Module
 
-Build and load [labs/part-09/pci-skeleton/](../../labs/part-09/pci-skeleton/) in VM. Confirm registration in `dmesg`; zero probes is acceptable.
+Build and load [labs/part-09/m9.4-pci-drivers/lab3-pci-skeleton/](../../labs/part-09/m9.4-pci-drivers/lab3-pci-skeleton/) in VM. Confirm registration in `dmesg`; zero probes is acceptable.
 
 ### Lab 4: Document Match Table Strategy
 

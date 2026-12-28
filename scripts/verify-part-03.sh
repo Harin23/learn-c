@@ -47,12 +47,14 @@ compile() {
 	fi
 }
 
-compile "$LABS/hash_fn_starter.c" hash_fn
-compile "$LABS/binary_search_starter.c" binary_search
-compile "$LABS/insertion_sort_starter.c" insertion_sort
-compile "$LABS/timing_starter.c" timing
+compile "$LABS/m3.2-hash-tables/lab1-hash-function/hash_fn_starter.c" hash_fn
+compile "$LABS/m3.4-algorithms/lab1-binary-search/binary_search_starter.c" binary_search
+compile "$LABS/m3.4-algorithms/lab2-insertion-sort/insertion_sort_starter.c" insertion_sort
+compile "$LABS/m3.5-performance/lab1-timing/timing_starter.c" timing
 
-for dir in list_starter stack_starter queue_starter hashmap_starter bst_starter merge_sort_starter; do
+for dir in m3.1-lists-stacks-queues/lab2-linked-list m3.1-lists-stacks-queues/lab3-stack \
+	m3.1-lists-stacks-queues/lab4-queue m3.2-hash-tables/lab3-hash-map \
+	m3.3-trees/lab2-bst m3.4-algorithms/lab3-merge-sort; do
 	if make -C "$LABS/$dir" clean all >/dev/null 2>&1; then
 		ok "$dir builds"
 	else

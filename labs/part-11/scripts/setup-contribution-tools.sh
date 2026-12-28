@@ -14,14 +14,14 @@ warn() { echo "WARN: $1"; WARN=$((WARN + 1)); }
 
 echo "=== Part 11 lab assets ==="
 for f in \
-	"$LABS/worksheets/11.1-patch-review-practice.md" \
-	"$LABS/worksheets/11.2-upstream-submission-plan.md" \
-	"$LABS/worksheets/11.3-contribution-execution.md" \
+	"$LABS/m11.1-patch-review/11.1-patch-review-practice.md" \
+	"$LABS/m11.2-contribution-process/11.2-upstream-submission-plan.md" \
+	"$LABS/m11.3-upstream-workflow/11.3-contribution-execution.md" \
 	"$LABS/checklists/upstream-submission-checklist.md" \
 	"$LABS/checklists/curriculum-completion-checklist.md" \
-	"$LABS/sample-patches/01-mini-util-style-bug.patch" \
-	"$LABS/sample-patches/02-kernel-doc-nits.patch" \
-	"$LABS/rebase-practice/setup.sh"
+	"$LABS/m11.1-patch-review/sample-patches/01-mini-util-style-bug.patch" \
+	"$LABS/m11.1-patch-review/sample-patches/02-kernel-doc-nits.patch" \
+	"$LABS/m11.1-patch-review/lab3-rebase-practice/setup.sh"
 do
 	if [ -f "$f" ]; then
 		ok "present $(basename "$f")"

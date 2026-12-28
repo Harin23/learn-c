@@ -32,7 +32,7 @@ By the end of this module you will be able to:
 
 ### Lab 1: MM and Sched Source Tour
 
-Worksheet: [labs/part-08/worksheets/8.4-mm-sched-kernel-tour.md](../../labs/part-08/worksheets/8.4-mm-sched-kernel-tour.md)
+Worksheet: [labs/part-08/m8.4-mm-scheduling/8.4-mm-sched-kernel-tour.md](../../labs/part-08/m8.4-mm-scheduling/8.4-mm-sched-kernel-tour.md)
 
 Locate functions related to Part 6 Projects 35 and 36 in the kernel tree.
 

@@ -72,4 +72,4 @@ Create sample files in project.
 
 ## Starter
 
-[labs/part-05/echo_server_starter.c](../../labs/part-05/echo_server_starter.c), [http_parse_starter.c](../../labs/part-05/http_parse_starter.c)
+[labs/part-05/m5.5-networking/lab1-echo-server/echo_server_starter.c](../../labs/part-05/m5.5-networking/lab1-echo-server/echo_server_starter.c), [http_parse_starter.c](../../labs/part-05/m5.5-networking/lab3-http/http_parse_starter.c)

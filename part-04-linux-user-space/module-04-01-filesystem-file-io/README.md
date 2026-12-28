@@ -36,13 +36,13 @@ By the end of this module you will be able to:
 
 Copy a file using `open`/`read`/`write` in a loop with a buffer (4096 bytes).
 
-Starter: [labs/part-04/copy_starter.c](../../labs/part-04/copy_starter.c)
+Starter: [labs/part-04/m4.1-file-io/lab1-posix-copy/copy_starter.c](../../labs/part-04/m4.1-file-io/lab1-posix-copy/copy_starter.c)
 
 ### Lab 2: Directory Listing
 
 List files in a directory with type and size from `stat`.
 
-Starter: [labs/part-04/listdir_starter.c](../../labs/part-04/listdir_starter.c)
+Starter: [labs/part-04/m4.1-file-io/lab2-directory-listing/listdir_starter.c](../../labs/part-04/m4.1-file-io/lab2-directory-listing/listdir_starter.c)
 
 ### Lab 3: Read `/proc/self/status`
 
@@ -60,7 +60,7 @@ Complete all three:
 2. **Log parser** — [projects/part-04/20-log-parser.md](../../projects/part-04/20-log-parser.md)
 3. **File organizer** — [projects/part-04/21-file-organizer.md](../../projects/part-04/21-file-organizer.md)
 
-Sample log: [labs/part-04/testdata/sample.log](../../labs/part-04/testdata/sample.log)
+Sample log: [labs/part-04/m4.1-file-io/project20-log-parser/testdata/sample.log](../../labs/part-04/m4.1-file-io/project20-log-parser/testdata/sample.log)
 
 ## Recommended Resources
 

@@ -34,7 +34,7 @@ By the end of this module you will be able to:
 
 Define `typedef int (*BinOp)(int, int)` and implement `add`, `sub`, `mul`, `safe_div`. Select operation via function pointer array.
 
-Starter: [labs/part-02/fn_ptr_calc_starter.c](../../labs/part-02/fn_ptr_calc_starter.c)
+Starter: [labs/part-02/m2.4-function-pointers/lab1-fn-ptr-calc/fn_ptr_calc_starter.c](../../labs/part-02/m2.4-function-pointers/lab1-fn-ptr-calc/fn_ptr_calc_starter.c)
 
 ### Lab 2: Apply to Array
 

@@ -11,7 +11,7 @@ Configure, build, and boot a custom Linux kernel in a VM. Document the full work
 
 - [vm-safety-checklist.md](../../labs/part-08/checklists/vm-safety-checklist.md) completed
 - [resources/part-08.md](../../resources/part-08.md) pinned kernel tag
-- Worksheet [8.2-kbuild-tour.md](../../labs/part-08/worksheets/8.2-kbuild-tour.md)
+- Worksheet [8.2-kbuild-tour.md](../../labs/part-08/m8.2-kernel-build/8.2-kbuild-tour.md)
 
 ## Safety
 
@@ -79,7 +79,7 @@ Document at least one problem encountered (config error, missing package, VM boo
 
 ## Worksheet
 
-[labs/part-08/worksheets/8.2-kbuild-tour.md](../../labs/part-08/worksheets/8.2-kbuild-tour.md)
+[labs/part-08/m8.2-kernel-build/8.2-kbuild-tour.md](../../labs/part-08/m8.2-kernel-build/8.2-kbuild-tour.md)
 
 ## Template
 

@@ -34,7 +34,7 @@ By the end of this module you will be able to:
 
 Matrix sum row-major vs column-major; time with `clock_gettime`.
 
-Starter: [labs/part-06/cache_matrix_starter.c](../../labs/part-06/cache_matrix_starter.c)
+Starter: [labs/part-06/m6.5-caches-interrupts/lab1-cache-matrix/cache_matrix_starter.c](../../labs/part-06/m6.5-caches-interrupts/lab1-cache-matrix/cache_matrix_starter.c)
 
 ### Lab 2: Read `/proc/interrupts`
 

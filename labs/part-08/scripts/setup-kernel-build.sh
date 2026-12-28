@@ -61,11 +61,11 @@ for f in \
 	"$LABS/configs/learn-c-base.config" \
 	"$LABS/checklists/vm-safety-checklist.md" \
 	"$LABS/checklists/kernel-patch-review-checklist.md" \
-	"$LABS/worksheets/8.1-boot-log-analysis.md" \
-	"$LABS/worksheets/8.2-kbuild-tour.md" \
-	"$LABS/worksheets/8.3-coding-style-lab.md" \
-	"$LABS/worksheets/8.4-mm-sched-kernel-tour.md" \
-	"$LABS/worksheets/8.5-locking-scavenger-hunt.md" \
+	"$LABS/m8.1-kernel-architecture/8.1-boot-log-analysis.md" \
+	"$LABS/m8.2-kernel-build/8.2-kbuild-tour.md" \
+	"$LABS/m8.3-subsystems-apis/8.3-coding-style-lab.md" \
+	"$LABS/m8.4-mm-scheduling/8.4-mm-sched-kernel-tour.md" \
+	"$LABS/m8.5-synchronization/8.5-locking-scavenger-hunt.md" \
 	"$LABS/scripts/qemu-boot-test.sh.template"
 do
 	if [ -f "$f" ]; then

@@ -36,7 +36,7 @@ In `$KERNEL_SRC` or Elixir, list files in:
 - `drivers/gpu/drm/`
 - `drivers/gpu/drm/amd/amdgpu/` (first 20 files)
 
-Worksheet: [labs/part-10/worksheets/10.2-drm-amdgpu-tree.md](../../labs/part-10/worksheets/10.2-drm-amdgpu-tree.md)
+Worksheet: [labs/part-10/m10.2-drm-amdgpu/10.2-drm-amdgpu-tree.md](../../labs/part-10/m10.2-drm-amdgpu/10.2-drm-amdgpu-tree.md)
 
 ### Lab 2: Find Driver Init
 

@@ -54,20 +54,20 @@ compile() {
 	fi
 }
 
-compile "$LABS/pointer_basics_starter.c" pointer_basics
-compile "$LABS/swap_starter.c" swap
-compile "$LABS/grow_array_starter.c" grow_array
-compile "$LABS/memory_addresses_starter.c" memory_addresses
-compile "$LABS/fn_ptr_calc_starter.c" fn_ptr_calc
-compile "$LABS/buffer_overflow_demo.c" overflow
+compile "$LABS/m2.1-pointers/lab1-pointer-basics/pointer_basics_starter.c" pointer_basics
+compile "$LABS/m2.1-pointers/lab2-swap/swap_starter.c" swap
+compile "$LABS/m2.2-dynamic-memory/lab2-grow-array/grow_array_starter.c" grow_array
+compile "$LABS/m2.3-memory-layout/lab1-memory-addresses/memory_addresses_starter.c" memory_addresses
+compile "$LABS/m2.4-function-pointers/lab1-fn-ptr-calc/fn_ptr_calc_starter.c" fn_ptr_calc
+compile "$LABS/m2.5-memory-debugging/lab3-watchpoint/buffer_overflow_demo.c" overflow
 
-if make -C "$LABS/darray_starter" clean all >/dev/null 2>&1; then
-	ok "darray_starter builds"
+if make -C "$LABS/m2.2-dynamic-memory/project9-dynamic-array" clean all >/dev/null 2>&1; then
+	ok "project9-dynamic-array builds"
 else
-	fail "darray_starter build failed"
+	fail "project9-dynamic-array build failed"
 fi
 
-if make -C "$LABS/leaky" clean all >/dev/null 2>&1; then
+if make -C "$LABS/m2.5-memory-debugging/lab2-leaky" clean all >/dev/null 2>&1; then
 	ok "leaky builds (bugs intentional — Valgrind should report errors)"
 else
 	fail "leaky build failed"

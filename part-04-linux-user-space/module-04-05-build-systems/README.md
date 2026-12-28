@@ -47,7 +47,7 @@ project/
 
 One Makefile building `mycat`, `logparser`, and `organizer` from shared `util.c`.
 
-Starter: [labs/part-04/makefile_lab/](../../labs/part-04/makefile_lab/)
+Starter: [labs/part-04/m4.5-build-systems/lab2-multi-binary/](../../labs/part-04/m4.5-build-systems/lab2-multi-binary/)
 
 ### Lab 3: Automatic Dependencies
 

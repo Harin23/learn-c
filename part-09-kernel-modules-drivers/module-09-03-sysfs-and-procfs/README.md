@@ -36,11 +36,11 @@ If using `device_create`, find your device under `/sys/class/`. Document paths.
 
 ### Lab 2: PCI Sysfs Tour
 
-Worksheet: [labs/part-09/worksheets/9.3-sysfs-tour.md](../../labs/part-09/worksheets/9.3-sysfs-tour.md)
+Worksheet: [labs/part-09/m9.3-sysfs-procfs/9.3-sysfs-tour.md](../../labs/part-09/m9.3-sysfs-procfs/9.3-sysfs-tour.md)
 
 ### Lab 3: Add Stats to Chardev Module
 
-Extend Project 48 (or [sysfs-stats starter](../../labs/part-09/sysfs-stats/)) with `read_count` and `write_count` sysfs files.
+Extend Project 48 (or [sysfs-stats starter](../../labs/part-09/m9.3-sysfs-procfs/lab3-sysfs-stats/)) with `read_count` and `write_count` sysfs files.
 
 ### Lab 4: Optional procfs Entry
 

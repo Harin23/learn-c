@@ -44,4 +44,4 @@ diff <(./mycat file.txt) file.txt
 
 ## Starter
 
-[labs/part-04/copy_starter.c](../../labs/part-04/copy_starter.c)
+[labs/part-04/m4.1-file-io/lab1-posix-copy/copy_starter.c](../../labs/part-04/m4.1-file-io/lab1-posix-copy/copy_starter.c)

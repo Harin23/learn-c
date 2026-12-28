@@ -34,13 +34,13 @@ By the end of this module you will be able to:
 
 Create two threads printing distinct messages; join both before exit.
 
-Starter: [labs/part-04/pthread_hello_starter.c](../../labs/part-04/pthread_hello_starter.c)
+Starter: [labs/part-04/m4.3-threads/lab1-pthread-hello/pthread_hello_starter.c](../../labs/part-04/m4.3-threads/lab1-pthread-hello/pthread_hello_starter.c)
 
 ### Lab 2: Race Condition Demo
 
 Increment shared counter from multiple threads without mutex — observe wrong total. Fix with mutex.
 
-Starter: [labs/part-04/pthread_counter_starter.c](../../labs/part-04/pthread_counter_starter.c)
+Starter: [labs/part-04/m4.3-threads/lab2-race-condition/pthread_counter_starter.c](../../labs/part-04/m4.3-threads/lab2-race-condition/pthread_counter_starter.c)
 
 ### Lab 3: Producer Thread + Consumer Thread (in-process)
 

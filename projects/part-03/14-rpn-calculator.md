@@ -78,7 +78,7 @@ Result printed once input ends (EOF or blank line after tokens).
 
 ## Starter
 
-[labs/part-03/stack_starter/](../../labs/part-03/stack_starter/)
+[labs/part-03/m3.1-lists-stacks-queues/lab3-stack/](../../labs/part-03/m3.1-lists-stacks-queues/lab3-stack/)
 
 ## Extension (Optional)
 

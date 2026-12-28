@@ -63,4 +63,4 @@ Include in README: paste of `strace -e trace=process,wait ./myshell` for running
 
 ## Starters
 
-[labs/part-05/fork_starter.c](../../labs/part-05/fork_starter.c), [exec_starter.c](../../labs/part-05/exec_starter.c)
+[labs/part-05/m5.2-fork-exec/lab1-fork/fork_starter.c](../../labs/part-05/m5.2-fork-exec/lab1-fork/fork_starter.c), [exec_starter.c](../../labs/part-05/m5.2-fork-exec/lab2-exec/exec_starter.c)

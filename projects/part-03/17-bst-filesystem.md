@@ -66,7 +66,7 @@ tree
 
 ## Starter
 
-[labs/part-03/bst_starter/](../../labs/part-03/bst_starter/)
+[labs/part-03/m3.3-trees/lab2-bst/](../../labs/part-03/m3.3-trees/lab2-bst/)
 
 ## Extension (Optional)
 

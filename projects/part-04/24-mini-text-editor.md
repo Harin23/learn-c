@@ -49,4 +49,4 @@ Full arrow key support requires parsing escape sequences (`\033[A`). Simpler mil
 
 ## Starter
 
-[labs/part-04/termios_starter.c](../../labs/part-04/termios_starter.c)
+[labs/part-04/m4.3-threads/project24-text-editor/termios_starter.c](../../labs/part-04/m4.3-threads/project24-text-editor/termios_starter.c)

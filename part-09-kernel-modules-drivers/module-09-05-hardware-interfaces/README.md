@@ -32,7 +32,7 @@ By the end of this module you will be able to:
 
 ### Lab 1: IRQ/MMIO Scavenger Hunt
 
-Worksheet: [labs/part-09/worksheets/9.5-irq-mmio-scavenger.md](../../labs/part-09/worksheets/9.5-irq-mmio-scavenger.md)
+Worksheet: [labs/part-09/m9.5-hardware-interfaces/9.5-irq-mmio-scavenger.md](../../labs/part-09/m9.5-hardware-interfaces/9.5-irq-mmio-scavenger.md)
 
 Find `request_irq` and `ioremap` in driver traced in Module 9.4.
 

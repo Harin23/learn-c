@@ -34,7 +34,7 @@ By the end of this module you will be able to:
 
 Compare `stat` on small file vs large file; note `Blocks` and `IO Block`.
 
-Starter: [labs/part-06/stat_compare_starter.sh](../../labs/part-06/stat_compare_starter.sh)
+Starter: [labs/part-06/m6.4-filesystems/lab1-stat-compare/stat_compare_starter.sh](../../labs/part-06/m6.4-filesystems/lab1-stat-compare/stat_compare_starter.sh)
 
 ### Lab 2: Same Inode, Hard Link
 

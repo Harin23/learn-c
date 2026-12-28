@@ -40,7 +40,7 @@ Write a program with:
 
 Print addresses of each. Run multiple times — which addresses change?
 
-Starter: [labs/part-02/memory_addresses_starter.c](../../labs/part-02/memory_addresses_starter.c)
+Starter: [labs/part-02/m2.3-memory-layout/lab1-memory-addresses/memory_addresses_starter.c](../../labs/part-02/m2.3-memory-layout/lab1-memory-addresses/memory_addresses_starter.c)
 
 ### Lab 2: Dangling Pointer Demonstration
 

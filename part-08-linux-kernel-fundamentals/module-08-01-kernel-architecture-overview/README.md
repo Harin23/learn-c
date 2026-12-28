@@ -40,7 +40,7 @@ dmesg -T | head -80
 journalctl -k -b | head -80   # if systemd
 ```
 
-Worksheet: [labs/part-08/worksheets/8.1-boot-log-analysis.md](../../labs/part-08/worksheets/8.1-boot-log-analysis.md)
+Worksheet: [labs/part-08/m8.1-kernel-architecture/8.1-boot-log-analysis.md](../../labs/part-08/m8.1-kernel-architecture/8.1-boot-log-analysis.md)
 
 ### Lab 2: Locate Boot Entry in Source
 

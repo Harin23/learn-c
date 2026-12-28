@@ -41,13 +41,13 @@ Write a program that declares `int x = 42` and `int *p = &x`. Print:
 - Value of `p` (should match address of `x`)
 - Value of `*p` (should be 42)
 
-Starter: [labs/part-02/pointer_basics_starter.c](../../labs/part-02/pointer_basics_starter.c)
+Starter: [labs/part-02/m2.1-pointers/lab1-pointer-basics/pointer_basics_starter.c](../../labs/part-02/m2.1-pointers/lab1-pointer-basics/pointer_basics_starter.c)
 
 ### Lab 2: Fix the Swap
 
 Implement `void swap(int *a, int *b)` that exchanges values in caller variables. Verify with GDB that caller variables change.
 
-Starter: [labs/part-02/swap_starter.c](../../labs/part-02/swap_starter.c)
+Starter: [labs/part-02/m2.1-pointers/lab2-swap/swap_starter.c](../../labs/part-02/m2.1-pointers/lab2-swap/swap_starter.c)
 
 ### Lab 3: String Reverse with Pointers
 

@@ -33,13 +33,13 @@ By the end of this module you will be able to:
 
 Wait for input with 5-second timeout; print whether data arrived or timeout.
 
-Starter: [labs/part-05/select_starter.c](../../labs/part-05/select_starter.c)
+Starter: [labs/part-05/m5.6-event-driven/lab1-select/select_starter.c](../../labs/part-05/m5.6-event-driven/lab1-select/select_starter.c)
 
 ### Lab 2: inotify Directory Watch
 
 Print events when files created/modified in a directory.
 
-Starter: [labs/part-05/inotify_starter.c](../../labs/part-05/inotify_starter.c)
+Starter: [labs/part-05/m5.6-event-driven/lab2-inotify/inotify_starter.c](../../labs/part-05/m5.6-event-driven/lab2-inotify/inotify_starter.c)
 
 ### Lab 3: poll Multiplex
 

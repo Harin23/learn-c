@@ -63,4 +63,4 @@ See [resources/part-04.md](../resources/part-04.md) for the canonical reading li
 | 25 | Producer-consumer (IPC) | 4.4 | [25-producer-consumer.md](../projects/part-04/25-producer-consumer.md) |
 | 26 | Static + shared library demo | 4.6 | [26-library-demo.md](../projects/part-04/26-library-demo.md) |
 
-Module 4.5 skills are integrated into all projects via Makefiles and the [multi-target build lab](../labs/part-04/makefile_lab/).
+Module 4.5 skills are integrated into all projects via Makefiles and the [multi-target build lab](../labs/part-04/m4.5-build-systems/lab2-multi-binary/).

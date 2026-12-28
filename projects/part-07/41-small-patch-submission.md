@@ -9,9 +9,9 @@ Fix a beginner-friendly bug or improve documentation with tests, producing a pro
 
 ## Option A — mini-util (recommended first)
 
-Repository: [labs/part-07/mini-util/](../../labs/part-07/mini-util/)
+Repository: [labs/part-07/m7.1-navigating-repos/lab2-mini-util/](../../labs/part-07/m7.1-navigating-repos/lab2-mini-util/)
 
-1. Read [ISSUES.md](../../labs/part-07/mini-util/ISSUES.md)
+1. Read [ISSUES.md](../../labs/part-07/m7.1-navigating-repos/lab2-mini-util/ISSUES.md)
 2. Pick issue `#1` or `#2` (or both as two commits)
 3. Add/update test in `tests/run_tests.sh`
 4. Fix code; all tests pass

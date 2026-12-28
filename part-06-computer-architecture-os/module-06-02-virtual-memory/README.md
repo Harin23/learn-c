@@ -35,19 +35,19 @@ By the end of this module you will be able to:
 long ps = sysconf(_SC_PAGESIZE);
 ```
 
-Starter: [labs/part-06/pagesize_starter.c](../../labs/part-06/pagesize_starter.c)
+Starter: [labs/part-06/m6.2-virtual-memory/lab1-page-size/pagesize_starter.c](../../labs/part-06/m6.2-virtual-memory/lab1-page-size/pagesize_starter.c)
 
 ### Lab 2: Parse `/proc/self/maps`
 
 Print each region: address range, permissions, offset, pathname.
 
-Starter: [labs/part-06/maps_parser_starter.c](../../labs/part-06/maps_parser_starter.c)
+Starter: [labs/part-06/m6.2-virtual-memory/lab2-maps-parser/maps_parser_starter.c](../../labs/part-06/m6.2-virtual-memory/lab2-maps-parser/maps_parser_starter.c)
 
 ### Lab 3: mmap Anonymous Region
 
 Allocate 1 MiB with `mmap`; touch every page; observe RSS in `/proc/self/status` VmRSS.
 
-Starter: [labs/part-06/mmap_touch_starter.c](../../labs/part-06/mmap_touch_starter.c)
+Starter: [labs/part-06/m6.2-virtual-memory/lab3-mmap/mmap_touch_starter.c](../../labs/part-06/m6.2-virtual-memory/lab3-mmap/mmap_touch_starter.c)
 
 ### Lab 4: strace mmap/munmap
 

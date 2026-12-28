@@ -50,7 +50,7 @@ vulkaninfo --summary 2>/dev/null | head -20
 
 ### Lab 3: Graphics Stack Worksheet
 
-Worksheet: [labs/part-10/worksheets/10.1-graphics-stack-tour.md](../../labs/part-10/worksheets/10.1-graphics-stack-tour.md)
+Worksheet: [labs/part-10/m10.1-graphics-stack/10.1-graphics-stack-tour.md](../../labs/part-10/m10.1-graphics-stack/10.1-graphics-stack-tour.md)
 
 ### Lab 4: Stack Diagram
 

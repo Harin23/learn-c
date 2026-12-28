@@ -34,7 +34,7 @@ By the end of this module you will be able to:
 
 Extract string/parse utilities from earlier projects into `libutil.a`.
 
-Starter: [labs/part-04/lib_demo/](../../labs/part-04/lib_demo/)
+Starter: [labs/part-04/m4.6-libraries/lab1-library-demo/](../../labs/part-04/m4.6-libraries/lab1-library-demo/)
 
 ### Lab 2: Convert to Shared Library
 

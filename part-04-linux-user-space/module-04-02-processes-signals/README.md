@@ -34,19 +34,19 @@ By the end of this module you will be able to:
 
 Write a program printing PID, PPID, and uid from `/proc/self/status`.
 
-Starter: [labs/part-04/proc_self_starter.c](../../labs/part-04/proc_self_starter.c)
+Starter: [labs/part-04/m4.2-processes-signals/lab1-proc-self/proc_self_starter.c](../../labs/part-04/m4.2-processes-signals/lab1-proc-self/proc_self_starter.c)
 
 ### Lab 2: Parse `/proc/[pid]/stat`
 
 Extract process state character and utime/stime fields (man `proc(5)` field order).
 
-Starter: [labs/part-04/proc_stat_starter.c](../../labs/part-04/proc_stat_starter.c)
+Starter: [labs/part-04/m4.2-processes-signals/lab2-proc-stat/proc_stat_starter.c](../../labs/part-04/m4.2-processes-signals/lab2-proc-stat/proc_stat_starter.c)
 
 ### Lab 3: SIGINT Handler
 
 Count Ctrl+C presses; quit on third SIGINT. Use `sigaction` with `SA_RESTART` discussion.
 
-Starter: [labs/part-04/signal_starter.c](../../labs/part-04/signal_starter.c)
+Starter: [labs/part-04/m4.2-processes-signals/lab3-sigint/signal_starter.c](../../labs/part-04/m4.2-processes-signals/lab3-sigint/signal_starter.c)
 
 ### Lab 4: List PIDs in `/proc`
 

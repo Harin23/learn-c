@@ -36,13 +36,13 @@ Skim `drivers/char/mem.c` or `Documentation/core-api/` char device section — n
 
 ### Lab 2: open() to Driver Walkthrough
 
-Worksheet: [labs/part-09/worksheets/9.2-chardev-walkthrough.md](../../labs/part-09/worksheets/9.2-chardev-walkthrough.md)
+Worksheet: [labs/part-09/m9.2-character-devices/9.2-chardev-walkthrough.md](../../labs/part-09/m9.2-character-devices/9.2-chardev-walkthrough.md)
 
 Extend Part 7 syscall trace with driver `open` callback.
 
 ### Lab 3: chardev-buffer Starter
 
-Build [labs/part-09/chardev-buffer/](../../labs/part-09/chardev-buffer/); create `/dev` node; test with [test_read.c](../../labs/part-09/user-tools/test_read.c) and [test_write.c](../../labs/part-09/user-tools/test_write.c).
+Build [labs/part-09/m9.2-character-devices/lab3-chardev-buffer/](../../labs/part-09/m9.2-character-devices/lab3-chardev-buffer/); create `/dev` node; test with [test_read.c](../../labs/part-09/m9.2-character-devices/user-tools/test_read.c) and [test_write.c](../../labs/part-09/m9.2-character-devices/user-tools/test_write.c).
 
 ### Lab 4: Error Paths
 

@@ -10,7 +10,7 @@ Explain Mesa's role in the graphics stack, outline its AMD-related source layout
 ## Prerequisites
 
 - Completed `DRM_AMDGPU_WALK.md` or in progress
-- Worksheet [10.3-mesa-scheduling.md](../../labs/part-10/worksheets/10.3-mesa-scheduling.md)
+- Worksheet [10.3-mesa-scheduling.md](../../labs/part-10/m10.3-mesa-scheduling/10.3-mesa-scheduling.md)
 
 ## Deliverable: `MESA_GPU_PATH.md`
 

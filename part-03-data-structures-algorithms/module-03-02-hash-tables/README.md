@@ -33,7 +33,7 @@ By the end of this module you will be able to:
 
 Implement djb2 hash for strings. Print bucket indices for a set of test words with `bucket_count = 8`. Observe clustering.
 
-Starter: [labs/part-03/hash_fn_starter.c](../../labs/part-03/hash_fn_starter.c)
+Starter: [labs/part-03/m3.2-hash-tables/lab1-hash-function/hash_fn_starter.c](../../labs/part-03/m3.2-hash-tables/lab1-hash-function/hash_fn_starter.c)
 
 ### Lab 2: Collision Counting
 
@@ -43,7 +43,7 @@ Given fixed buckets and 100 random keys, count collisions. Relate to load factor
 
 Complete insert, get, delete, and resize in the starter.
 
-Starter: [labs/part-03/hashmap_starter/](../../labs/part-03/hashmap_starter/)
+Starter: [labs/part-03/m3.2-hash-tables/lab3-hash-map/](../../labs/part-03/m3.2-hash-tables/lab3-hash-map/)
 
 ### Lab 4: Word Frequency
 

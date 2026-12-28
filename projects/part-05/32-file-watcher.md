@@ -51,4 +51,4 @@ rm /tmp/watchtest/a.txt
 
 ## Starter
 
-[labs/part-05/inotify_starter.c](../../labs/part-05/inotify_starter.c)
+[labs/part-05/m5.6-event-driven/lab2-inotify/inotify_starter.c](../../labs/part-05/m5.6-event-driven/lab2-inotify/inotify_starter.c)

@@ -32,7 +32,7 @@ By the end of this module you will be able to:
 
 ### Lab 1: Locking Scavenger Hunt
 
-Worksheet: [labs/part-08/worksheets/8.5-locking-scavenger-hunt.md](../../labs/part-08/worksheets/8.5-locking-scavenger-hunt.md)
+Worksheet: [labs/part-08/m8.5-synchronization/8.5-locking-scavenger-hunt.md](../../labs/part-08/m8.5-synchronization/8.5-locking-scavenger-hunt.md)
 
 Find locks along your Project 40 vfs path.
 

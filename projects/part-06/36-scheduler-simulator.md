@@ -57,11 +57,11 @@ Definitions:
 
 ## Test File
 
-[labs/part-06/testdata/processes.txt](../../labs/part-06/testdata/processes.txt)
+[labs/part-06/m6.3-scheduling/lab3-fcfs-simulator/testdata/processes.txt](../../labs/part-06/m6.3-scheduling/lab3-fcfs-simulator/testdata/processes.txt)
 
 ## Starter
 
-[labs/part-06/sched_fcfs_starter.c](../../labs/part-06/sched_fcfs_starter.c)
+[labs/part-06/m6.3-scheduling/lab3-fcfs-simulator/sched_fcfs_starter.c](../../labs/part-06/m6.3-scheduling/lab3-fcfs-simulator/sched_fcfs_starter.c)
 
 ## Written Component
 

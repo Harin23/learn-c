@@ -49,4 +49,4 @@ Print from `/proc/[pid]/status`: Name, State, Pid, PPid, Uid, VmRSS.
 
 ## Starter
 
-[labs/part-04/proc_stat_starter.c](../../labs/part-04/proc_stat_starter.c)
+[labs/part-04/m4.2-processes-signals/lab2-proc-stat/proc_stat_starter.c](../../labs/part-04/m4.2-processes-signals/lab2-proc-stat/proc_stat_starter.c)

@@ -46,22 +46,22 @@ compile() {
 	fi
 }
 
-compile "$LABS/errno_starter.c" errno
-compile "$LABS/fork_starter.c" fork
-compile "$LABS/exec_starter.c" exec
-compile "$LABS/pipe_fork_starter.c" pipe_fork
-compile "$LABS/dup2_starter.c" dup2
-compile "$LABS/condvar_starter.c" condvar "-pthread"
-compile "$LABS/echo_server_starter.c" echo_server
-compile "$LABS/echo_client_starter.c" echo_client
-compile "$LABS/http_parse_starter.c" http_parse
-compile "$LABS/select_starter.c" select
-compile "$LABS/inotify_starter.c" inotify
+compile "$LABS/m5.1-syscalls/lab3-errno/errno_starter.c" errno
+compile "$LABS/m5.2-fork-exec/lab1-fork/fork_starter.c" fork
+compile "$LABS/m5.2-fork-exec/lab2-exec/exec_starter.c" exec
+compile "$LABS/m5.3-pipes/lab1-pipe-fork/pipe_fork_starter.c" pipe_fork
+compile "$LABS/m5.3-pipes/lab2-dup2/dup2_starter.c" dup2
+compile "$LABS/m5.4-pthreads-advanced/lab1-condvar/condvar_starter.c" condvar "-pthread"
+compile "$LABS/m5.5-networking/lab1-echo-server/echo_server_starter.c" echo_server
+compile "$LABS/m5.5-networking/lab2-echo-client/echo_client_starter.c" echo_client
+compile "$LABS/m5.5-networking/lab3-http/http_parse_starter.c" http_parse
+compile "$LABS/m5.6-event-driven/lab1-select/select_starter.c" select
+compile "$LABS/m5.6-event-driven/lab2-inotify/inotify_starter.c" inotify
 
-if make -C "$LABS/tpool_starter" clean all >/dev/null 2>&1; then
-	ok "tpool_starter builds"
+if make -C "$LABS/m5.4-pthreads-advanced/lab3-thread-pool" clean all >/dev/null 2>&1; then
+	ok "lab3-thread-pool builds"
 else
-	fail "tpool_starter build failed"
+	fail "lab3-thread-pool build failed"
 fi
 
 echo ""

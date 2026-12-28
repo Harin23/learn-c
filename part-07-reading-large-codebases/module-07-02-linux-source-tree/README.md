@@ -42,7 +42,7 @@ git clone --depth=1 https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/lin
 
 Alternative shallow topic browse: [elixir.bootlin.com/linux/latest/source](https://elixir.bootlin.com/linux/latest/source)
 
-Worksheet: [labs/part-07/worksheets/7.2-kernel-tree-tour.md](../../labs/part-07/worksheets/7.2-kernel-tree-tour.md)
+Worksheet: [labs/part-07/m7.2-linux-source-tree/7.2-kernel-tree-tour.md](../../labs/part-07/m7.2-linux-source-tree/7.2-kernel-tree-tour.md)
 
 ### Lab 2: Locate Syscall Definitions
 

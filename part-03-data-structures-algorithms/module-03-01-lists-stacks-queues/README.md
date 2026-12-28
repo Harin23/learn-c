@@ -41,19 +41,19 @@ Before coding, draw diagrams for:
 
 Complete the linked list API in the starter code.
 
-Starter: [labs/part-03/list_starter/](../../labs/part-03/list_starter/)
+Starter: [labs/part-03/m3.1-lists-stacks-queues/lab2-linked-list/](../../labs/part-03/m3.1-lists-stacks-queues/lab2-linked-list/)
 
 ### Lab 3: Stack with Linked List Backend
 
 Implement push/pop/peek using a linked list (no array). Verify LIFO order.
 
-Starter: [labs/part-03/stack_starter/](../../labs/part-03/stack_starter/)
+Starter: [labs/part-03/m3.1-lists-stacks-queues/lab3-stack/](../../labs/part-03/m3.1-lists-stacks-queues/lab3-stack/)
 
 ### Lab 4: Queue with Circular Buffer
 
 Implement a queue using a fixed-capacity ring buffer with `malloc`'d storage, or a linked queue with tail pointer.
 
-Starter: [labs/part-03/queue_starter/](../../labs/part-03/queue_starter/)
+Starter: [labs/part-03/m3.1-lists-stacks-queues/lab4-queue/](../../labs/part-03/m3.1-lists-stacks-queues/lab4-queue/)
 
 ## Mini-Projects
 

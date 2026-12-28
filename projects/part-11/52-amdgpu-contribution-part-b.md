@@ -12,7 +12,7 @@ Execute the contribution planned in Part 10's preview and Module 11.2. Submit (P
 
 - `AMDGPU_TRACE.md` (Project 52 Part A) with Part 11 preview section
 - `UPSTREAM_SUBMISSION_PLAN.md` (Module 11.2)
-- Worksheet [11.3-contribution-execution.md](../../labs/part-11/worksheets/11.3-contribution-execution.md)
+- Worksheet [11.3-contribution-execution.md](../../labs/part-11/m11.3-upstream-workflow/11.3-contribution-execution.md)
 
 ## Choose one contribution option
 

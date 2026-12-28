@@ -9,7 +9,7 @@ Plan your Project 52 Part B contribution: identify MAINTAINERS routing, draft a 
 
 ## Prerequisites
 
-- Worksheet [11.2-upstream-submission-plan.md](../../labs/part-11/worksheets/11.2-upstream-submission-plan.md)
+- Worksheet [11.2-upstream-submission-plan.md](../../labs/part-11/m11.2-contribution-process/11.2-upstream-submission-plan.md)
 - Completed `AMDGPU_TRACE.md` (Project 52 Part A) with Part 11 preview section
 - `$KERNEL_SRC` with `scripts/get_maintainer.pl`
 
