@@ -43,7 +43,7 @@ valgrind --leak-check=full --show-leak-kinds=all ./your_program
 
 The provided program leaks memory, double-frees, and has a use-after-free. Fix all issues until Valgrind reports **0 errors, 0 leaks**.
 
-Location: [labs/part-02/leaky/](../../labs/part-02/leaky/)
+Location: [labs/part-02/m2.5-memory-debugging/lab2-leaky/](../../labs/part-02/m2.5-memory-debugging/lab2-leaky/)
 
 See [projects/part-02/12-valgrind-fix.md](../../projects/part-02/12-valgrind-fix.md) for rubric.
 
@@ -51,7 +51,7 @@ See [projects/part-02/12-valgrind-fix.md](../../projects/part-02/12-valgrind-fix
 
 Set a hardware watchpoint on a heap variable that gets corrupted. Find the write that overruns a buffer.
 
-Starter discussion in [labs/part-02/buffer_overflow_demo.c](../../labs/part-02/buffer_overflow_demo.c)
+Starter discussion in [labs/part-02/m2.5-memory-debugging/lab3-watchpoint/buffer_overflow_demo.c](../../labs/part-02/m2.5-memory-debugging/lab3-watchpoint/buffer_overflow_demo.c)
 
 ### Lab 4: Pitfalls Checklist
 

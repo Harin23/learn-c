@@ -35,9 +35,9 @@ Run [labs/part-07/scripts/setup-tools.sh](../../labs/part-07/scripts/setup-tools
 
 ### Lab 2: mini-util Orientation
 
-Explore [labs/part-07/mini-util/](../../labs/part-07/mini-util/): build, run tests, generate tags.
+Explore [labs/part-07/m7.1-navigating-repos/lab2-mini-util/](../../labs/part-07/m7.1-navigating-repos/lab2-mini-util/): build, run tests, generate tags.
 
-Worksheet: [labs/part-07/worksheets/7.1-mini-util-orientation.md](../../labs/part-07/worksheets/7.1-mini-util-orientation.md)
+Worksheet: [labs/part-07/m7.1-navigating-repos/7.1-mini-util-orientation.md](../../labs/part-07/m7.1-navigating-repos/7.1-mini-util-orientation.md)
 
 ### Lab 3: Clone and Build External Project
 

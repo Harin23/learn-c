@@ -10,7 +10,7 @@ Walk through DRM core and AMDGPU driver source layout. Document key files, drive
 ## Prerequisites
 
 - `$KERNEL_SRC` or Elixir at pinned tag ([resources/part-10.md](../../resources/part-10.md))
-- Worksheet [10.2-drm-amdgpu-tree.md](../../labs/part-10/worksheets/10.2-drm-amdgpu-tree.md)
+- Worksheet [10.2-drm-amdgpu-tree.md](../../labs/part-10/m10.2-drm-amdgpu/10.2-drm-amdgpu-tree.md)
 
 ## Deliverable: `DRM_AMDGPU_WALK.md`
 

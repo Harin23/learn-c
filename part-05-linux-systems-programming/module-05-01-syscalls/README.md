@@ -47,7 +47,7 @@ Trace `cat file` vs your mycat. Count read/write syscalls for same file size.
 
 Call `open("/nonexistent", O_RDONLY)` and print `errno` with `strerror`.
 
-Starter: [labs/part-05/errno_starter.c](../../labs/part-05/errno_starter.c)
+Starter: [labs/part-05/m5.1-syscalls/lab3-errno/errno_starter.c](../../labs/part-05/m5.1-syscalls/lab3-errno/errno_starter.c)
 
 ### Lab 4: Syscall Inventory
 

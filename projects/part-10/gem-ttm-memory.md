@@ -10,7 +10,7 @@ Analyze how AMDGPU uses GEM and TTM for GPU memory management. Read kernel sourc
 ## Prerequisites
 
 - Part 6 virtual memory review
-- Worksheet [10.4-gem-ttm-tour.md](../../labs/part-10/worksheets/10.4-gem-ttm-tour.md)
+- Worksheet [10.4-gem-ttm-tour.md](../../labs/part-10/m10.4-gem-ttm/10.4-gem-ttm-tour.md)
 
 ## Deliverable: `GEM_TTM_ANALYSIS.md`
 

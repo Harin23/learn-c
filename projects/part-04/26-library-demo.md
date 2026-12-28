@@ -79,7 +79,7 @@ nm lib/libutil.a | head
 
 ## Starter
 
-[labs/part-04/lib_demo/](../../labs/part-04/lib_demo/)
+[labs/part-04/m4.6-libraries/lab1-library-demo/](../../labs/part-04/m4.6-libraries/lab1-library-demo/)
 
 ## Part 4 Completion
 

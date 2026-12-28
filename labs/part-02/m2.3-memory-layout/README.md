@@ -10,7 +10,7 @@ Each lab's first lines are quoted from the module brief. Items marked *(practice
 
 > Write a program with a global variable, a function-local automatic variable, a `static` local variable, and a heap variable from `malloc`. Print addresses of each. Run multiple times — which addresses change?
 
-Starter: [memory_addresses_starter.c](../memory_addresses_starter.c)
+Starter: [memory_addresses_starter.c](lab1-memory-addresses/memory_addresses_starter.c)
 
 - [ ] The starter's TODO done: `global_counter`, `static_var`, `main_local`, `heap_var` all printed with `%p` and `(void *)`
 - [ ] Careful with `heap_var`: print the pointer's *value* (the heap address), not `&heap_var` (that's a stack address). *(practice)* Print both and label them

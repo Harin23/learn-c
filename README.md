@@ -26,34 +26,34 @@ Projects for these parts are listed in [docs/project-sequence.md](docs/project-s
 
 - [x] 1.1 — First C Program, Variables, and Types
   - [x] Lab 1: Toolchain verification (`scripts/verify-part-01.sh`)
-  - [x] Lab 2: Format specifier experiments (`module-01-01-first-c-program/format_experiment.c`)
+  - [x] Lab 2: Format specifier experiments (`labs/part-01/m1.1-first-program/lab2-format-specifiers/format_experiment.c`)
   - [x] Lab 3: Type sizes with `sizeof`
   - [x] Lab 4: Temperature converter
   - [x] Project 1: Unit Converter CLI → `project-repos/project-1`
 - [x] 1.2 — Control Flow and Basic I/O
-  - [x] Lab 1: FizzBuzz three ways (`module-01-02-control-flow/fizzbuzz.c`)
-  - [x] Lab 2: Input sanitizer (`module-01-02-control-flow/input-sanitizer.c`)
-  - [x] Lab 3: Line counter (`labs/part-01/line_counter_starter.c`)
+  - [x] Lab 1: FizzBuzz three ways (`labs/part-01/m1.2-control-flow/lab1-fizzbuzz/fizzbuzz.c`)
+  - [x] Lab 2: Input sanitizer (`labs/part-01/m1.2-control-flow/lab2-input-sanitizer/input-sanitizer.c`)
+  - [x] Lab 3: Line counter (`labs/part-01/m1.2-control-flow/lab3-line-counter/line_counter_starter.c`)
   - [x] Project 2: Guess-the-Number Game → `project-repos/project-2`
   - [x] Project 3: Grade Calculator → `project-repos/project-3`
 - [x] 1.3 — Functions and Program Organization
-  - [x] Lab 1: Extract math helpers into `.h`/`.c` (`labs/part-01/math_utils_starter/`)
+  - [x] Lab 1: Extract math helpers into `.h`/`.c` (`labs/part-01/m1.3-functions/lab1-math-utils/`)
   - [x] Lab 2: Makefile build (`all` + `clean`)
-  - [x] Lab 3: Pass-by-value with GDB (`module-01-03-functions/swap-demo.c`)
+  - [x] Lab 3: Pass-by-value with GDB (`labs/part-01/m1.3-functions/lab3-swap-demo/swap-demo.c`)
   - [x] Project 4: Statistics Library → `project-repos/project-4`
   - [x] Exit criteria signed off
 - [ ] 1.4 — Arrays, Strings, Structs, and Enums
-  - [x] Lab 1: Reverse string in place (`labs/part-01/reverse_string_starter.c`)
-  - [x] Lab 2: CSV line parser (`labs/part-01/sample_contacts.csv`)
+  - [x] Lab 1: Reverse string in place (`labs/part-01/m1.4-arrays-structs/lab1-reverse-string/reverse_string_starter.c`)
+  - [x] Lab 2: CSV line parser (`labs/part-01/m1.4-arrays-structs/lab2-csv-parser/sample_contacts.csv`)
   - [x] Lab 3: Enum state machine
   - [x] Project 5: Contact Card Manager
   - [ ] Project 6: Word Counter CLI
   - [ ] Exit criteria signed off
 - [ ] 1.5 — Basic Debugging and Git Fundamentals
-  - [ ] Lab 1: Debug the buggy calculator (`labs/part-01/buggy_calc/`)
+  - [ ] Lab 1: Debug the buggy calculator (`labs/part-01/m1.5-debugging-git/lab1-buggy-calc/`)
   - [ ] Lab 2: Introduce and find an off-by-one bug
   - [ ] Lab 3: Git workflow
-  - [ ] Project 7: Student Gradebook capstone (`labs/part-01/gradebook_starter/`)
+  - [ ] Project 7: Student Gradebook capstone (`labs/part-01/m1.5-debugging-git/project7-gradebook/`)
   - [ ] Exit criteria signed off
 - [ ] Part 1 exit gate passed
 </details>
@@ -197,7 +197,7 @@ Projects for these parts are listed in [docs/project-sequence.md](docs/project-s
 learn-c/
 ├── docs/                    # Cross-cutting documentation
 ├── part-01-.../            # Part directories with module READMEs
-├── labs/                    # Starter code for hands-on labs
+├── labs/                    # Lab code: part-NN/mN.N-module/labN-name/
 ├── projects/                # Project specs and rubrics
 ├── resources/               # Reading lists per part
 └── scripts/                 # Verification and utility scripts

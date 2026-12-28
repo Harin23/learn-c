@@ -4,7 +4,7 @@ Background for [Project 7](07-gradebook-capstone.md). These notes cover what's n
 
 Every example and output below was compiled and run with GCC 15.2 and GDB 17.1 on 2026-12-27, except where a note says it's reasoning only. Starter files were tested on a **copy** in a scratch folder. Nothing in `gradebook_starter/` was changed.
 
-Related lab notes: [GDB](../../labs/part-01/buggy_calc/notes.md) · [off-by-one](../../labs/part-01/off_by_one/notes.md) · [Git](../../labs/part-01/git_workflow/notes.md) (Lab 3 *is* the capstone's CSV-load branch).
+Related lab notes: [GDB](../../labs/part-01/m1.5-debugging-git/lab1-buggy-calc/notes.md) · [off-by-one](../../labs/part-01/m1.5-debugging-git/lab2-off-by-one/notes.md) · [Git](../../labs/part-01/m1.5-debugging-git/lab3-git-workflow/notes.md) (Lab 3 *is* the capstone's CSV-load branch).
 
 ## Already covered elsewhere
 

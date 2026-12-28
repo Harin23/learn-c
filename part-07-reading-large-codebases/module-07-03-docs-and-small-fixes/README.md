@@ -31,7 +31,7 @@ By the end of this module you will be able to:
 
 ### Lab 1: Fix mini-util Bug
 
-Fix documented issue in [labs/part-07/mini-util/ISSUES.md](../../labs/part-07/mini-util/ISSUES.md). Run test script.
+Fix documented issue in [labs/part-07/m7.1-navigating-repos/lab2-mini-util/ISSUES.md](../../labs/part-07/m7.1-navigating-repos/lab2-mini-util/ISSUES.md). Run test script.
 
 ### Lab 2: Write Patch Series
 

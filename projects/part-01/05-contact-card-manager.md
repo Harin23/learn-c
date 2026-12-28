@@ -68,7 +68,7 @@ Contact Manager
 3. Search partial name "Ali" matches "Alice"
 4. Add 51st contact — error message, no crash
 
-Sample CSV for parser lab (not required for this project): [sample_contacts.csv](../../labs/part-01/sample_contacts.csv)
+Sample CSV for parser lab (not required for this project): [sample_contacts.csv](../../labs/part-01/m1.4-arrays-structs/lab2-csv-parser/sample_contacts.csv)
 
 ## Extension (Optional)
 

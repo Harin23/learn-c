@@ -12,7 +12,7 @@ Build everything with `gcc -std=c11 -Wall -Wextra -Wpedantic -g -O0` (or your `-
 
 > Declare `int x = 42` and `int *p = &x`. Print the value of `x`, the address of `x` with `%p` and `(void *)&x`, the value of `p`, and the value of `*p`.
 
-Starter: [pointer_basics_starter.c](../pointer_basics_starter.c)
+Starter: [pointer_basics_starter.c](lab1-pointer-basics/pointer_basics_starter.c)
 
 - [ ] All four `printf`s filled in. `&x` and `p` print the same address; `x` and `*p` both print 42
 - [ ] Every `%p` argument is cast to `(void *)`
@@ -24,7 +24,7 @@ Starter: [pointer_basics_starter.c](../pointer_basics_starter.c)
 
 > Implement `void swap(int *a, int *b)` that exchanges values in caller variables. Verify with GDB that caller variables change.
 
-Starter: [swap_starter.c](../swap_starter.c)
+Starter: [swap_starter.c](lab2-swap/swap_starter.c)
 
 - [ ] Run the starter unchanged first and record the wrong output (this is the Part 1 GDB swap-demo bug)
 - [ ] Change the signature **and** the call site (`swap_int(&x, &y)`)
@@ -41,7 +41,7 @@ Starter: [swap_starter.c](../swap_starter.c)
 - [ ] The empty string doesn't compute a pointer *before* the buffer (notes §6, the `s - 1` trap)
 - [ ] Called on a `char buf[]`, never on a string literal (notes §5)
 - [ ] Clean under `-fsanitize=address,undefined` for every test
-- [ ] Compare with your Part 1 index version (`labs/part-01/reverse_string_starter.c`): same results?
+- [ ] Compare with your Part 1 index version (`labs/part-01/m1.4-arrays-structs/lab1-reverse-string/reverse_string_starter.c`): same results?
 
 ## Lab 4: Array Sum via Pointer Walk
 

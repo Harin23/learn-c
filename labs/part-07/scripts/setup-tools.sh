@@ -25,7 +25,7 @@ check cscope cscope
 
 echo ""
 echo "=== mini-util build ==="
-if make -C "$ROOT/mini-util" clean all >/dev/null 2>&1; then
+if make -C "$ROOT/m7.1-navigating-repos/lab2-mini-util" clean all >/dev/null 2>&1; then
 	ok "mini-util builds"
 else
 	fail "mini-util build failed"

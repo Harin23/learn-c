@@ -20,7 +20,7 @@ Each lab's first lines are quoted from the module brief. Items marked *(practice
 
 > Start with capacity 4. Read integers until EOF, doubling capacity with `realloc` when full. Print count and sum. Free at end.
 
-Starter: [grow_array_starter.c](../grow_array_starter.c)
+Starter: [grow_array_starter.c](lab2-grow-array/grow_array_starter.c)
 
 - [ ] The `realloc` result goes into a **temporary** first; on `NULL` the old block is still freed (notes §4)
 - [ ] `capacity` is updated only after `realloc` succeeds

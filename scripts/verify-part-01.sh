@@ -48,21 +48,21 @@ compile() {
 	fi
 }
 
-compile "$LABS/hello.c" hello
-compile "$LABS/line_counter_starter.c" line_counter
-compile "$LABS/reverse_string_starter.c" reverse
-compile "$LABS/math_utils_starter/math_demo.c" math_demo
+compile "$LABS/m1.1-first-program/lab1-toolchain/hello.c" hello
+compile "$LABS/m1.2-control-flow/lab3-line-counter/line_counter_starter.c" line_counter
+compile "$LABS/m1.4-arrays-structs/lab1-reverse-string/reverse_string_starter.c" reverse
+compile "$LABS/m1.3-functions/lab1-math-utils/math_demo.c" math_demo
 
-if make -C "$LABS/buggy_calc" clean all >/dev/null 2>&1; then
-	ok "buggy_calc builds"
+if make -C "$LABS/m1.5-debugging-git/lab1-buggy-calc" clean all >/dev/null 2>&1; then
+	ok "lab1-buggy-calc builds"
 else
-	fail "buggy_calc build failed"
+	fail "lab1-buggy-calc build failed"
 fi
 
-if make -C "$LABS/gradebook_starter" clean all >/dev/null 2>&1; then
-	ok "gradebook_starter builds"
+if make -C "$LABS/m1.5-debugging-git/project7-gradebook" clean all >/dev/null 2>&1; then
+	ok "project7-gradebook builds"
 else
-	fail "gradebook_starter build failed"
+	fail "project7-gradebook build failed"
 fi
 
 echo ""

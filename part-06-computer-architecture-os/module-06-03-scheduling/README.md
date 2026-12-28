@@ -52,7 +52,7 @@ Document what changed (priority/nice).
 
 Complete FCFS queue for given burst times.
 
-Starter: [labs/part-06/sched_fcfs_starter.c](../../labs/part-06/sched_fcfs_starter.c)
+Starter: [labs/part-06/m6.3-scheduling/lab3-fcfs-simulator/sched_fcfs_starter.c](../../labs/part-06/m6.3-scheduling/lab3-fcfs-simulator/sched_fcfs_starter.c)
 
 ### Lab 4: Round-Robin Extension
 

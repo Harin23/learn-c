@@ -83,7 +83,7 @@ status
 
 ## Starter
 
-[labs/part-03/queue_starter/](../../labs/part-03/queue_starter/)
+[labs/part-03/m3.1-lists-stacks-queues/lab4-queue/](../../labs/part-03/m3.1-lists-stacks-queues/lab4-queue/)
 
 ## Extension (Optional)
 

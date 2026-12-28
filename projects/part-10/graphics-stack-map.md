@@ -9,7 +9,7 @@ Document the Linux graphics stack from an application down to AMD GPU hardware. 
 
 ## Prerequisites
 
-- Worksheet [10.1-graphics-stack-tour.md](../../labs/part-10/worksheets/10.1-graphics-stack-tour.md)
+- Worksheet [10.1-graphics-stack-tour.md](../../labs/part-10/m10.1-graphics-stack/10.1-graphics-stack-tour.md)
 
 ## Deliverable: `GRAPHICS_STACK.md`
 

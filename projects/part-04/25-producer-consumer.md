@@ -62,7 +62,7 @@ Use POSIX named semaphores: `/pc_empty`, `/pc_full`, `/pc_mutex` (unlink on star
 
 ## Starter
 
-[labs/part-04/shm_starter/](../../labs/part-04/shm_starter/)
+[labs/part-04/m4.4-ipc/lab2-shared-memory/](../../labs/part-04/m4.4-ipc/lab2-shared-memory/)
 
 ## Linking
 

@@ -77,9 +77,9 @@ Include:
 
 ## Starters
 
-- [labs/part-03/insertion_sort_starter.c](../../labs/part-03/insertion_sort_starter.c)
-- [labs/part-03/merge_sort_starter/](../../labs/part-03/merge_sort_starter/)
-- [labs/part-03/timing_starter.c](../../labs/part-03/timing_starter.c)
+- [labs/part-03/m3.4-algorithms/lab2-insertion-sort/insertion_sort_starter.c](../../labs/part-03/m3.4-algorithms/lab2-insertion-sort/insertion_sort_starter.c)
+- [labs/part-03/m3.4-algorithms/lab3-merge-sort/](../../labs/part-03/m3.4-algorithms/lab3-merge-sort/)
+- [labs/part-03/m3.5-performance/lab1-timing/timing_starter.c](../../labs/part-03/m3.5-performance/lab1-timing/timing_starter.c)
 
 ## Part 3 Completion
 

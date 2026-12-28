@@ -46,7 +46,7 @@ Or browse on GitLab web UI — document paths only.
 
 ### Lab 3: Mesa Scheduling Worksheet
 
-Worksheet: [labs/part-10/worksheets/10.3-mesa-scheduling.md](../../labs/part-10/worksheets/10.3-mesa-scheduling.md)
+Worksheet: [labs/part-10/m10.3-mesa-scheduling/10.3-mesa-scheduling.md](../../labs/part-10/m10.3-mesa-scheduling/10.3-mesa-scheduling.md)
 
 ### Lab 4: Written Comparison
 

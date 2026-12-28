@@ -24,7 +24,7 @@ Requirements:
 - Row-major sum vs column-major sum
 - Use `clock_gettime(CLOCK_MONOTONIC)`
 
-Starter: [labs/part-06/cache_matrix_starter.c](../../labs/part-06/cache_matrix_starter.c)
+Starter: [labs/part-06/m6.5-caches-interrupts/lab1-cache-matrix/cache_matrix_starter.c](../../labs/part-06/m6.5-caches-interrupts/lab1-cache-matrix/cache_matrix_starter.c)
 
 ## Part B — Interrupt Observation
 

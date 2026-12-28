@@ -60,7 +60,7 @@ Add minimal, guarded debug instrumentation on the syscall path you traced in Par
 
 ## Worksheet
 
-[labs/part-08/worksheets/8.3-coding-style-lab.md](../../labs/part-08/worksheets/8.3-coding-style-lab.md)
+[labs/part-08/m8.3-subsystems-apis/8.3-coding-style-lab.md](../../labs/part-08/m8.3-subsystems-apis/8.3-coding-style-lab.md)
 
 ## Do not
 

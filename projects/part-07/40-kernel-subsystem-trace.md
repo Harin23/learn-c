@@ -60,7 +60,7 @@ One `Documentation/` file that explains this area; 5-line summary.
 
 ## Worksheet
 
-[labs/part-07/worksheets/7.2-kernel-tree-tour.md](../../labs/part-07/worksheets/7.2-kernel-tree-tour.md)
+[labs/part-07/m7.2-linux-source-tree/7.2-kernel-tree-tour.md](../../labs/part-07/m7.2-linux-source-tree/7.2-kernel-tree-tour.md)
 
 ## Note
 

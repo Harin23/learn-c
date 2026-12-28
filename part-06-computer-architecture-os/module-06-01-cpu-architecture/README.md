@@ -32,7 +32,7 @@ By the end of this module you will be able to:
 ### Lab 1: Generate Assembly
 
 ```bash
-gcc -S -O0 -fno-omit-frame-pointer -o hello.s labs/part-06/hello.c
+gcc -S -O0 -fno-omit-frame-pointer -o hello.s labs/part-06/m6.1-cpu-architecture/lab1-assembly/hello.c
 ```
 
 Identify `main`, `call`, `ret`, and stack setup in output.
@@ -40,7 +40,7 @@ Identify `main`, `call`, `ret`, and stack setup in output.
 ### Lab 2: objdump Binary
 
 ```bash
-gcc -g -O0 -o hello labs/part-06/hello.c
+gcc -g -O0 -o hello labs/part-06/m6.1-cpu-architecture/lab1-assembly/hello.c
 objdump -d -M intel hello | less
 ```
 
@@ -50,7 +50,7 @@ Compare Intel syntax to AT&T (`objdump -d` default).
 
 Set breakpoint in `add` function; `disassemble` and `info registers`.
 
-Starter: [labs/part-06/add_regs.c](../../labs/part-06/add_regs.c)
+Starter: [labs/part-06/m6.1-cpu-architecture/lab3-gdb-disassemble/add_regs.c](../../labs/part-06/m6.1-cpu-architecture/lab3-gdb-disassemble/add_regs.c)
 
 ### Lab 4: Trace a Function Call
 

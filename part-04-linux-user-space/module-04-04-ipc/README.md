@@ -33,13 +33,13 @@ By the end of this module you will be able to:
 
 Create pipe; write message in main, read from other end (no fork yet — demonstrates fd pair).
 
-Starter: [labs/part-04/pipe_starter.c](../../labs/part-04/pipe_starter.c)
+Starter: [labs/part-04/m4.4-ipc/lab1-pipe/pipe_starter.c](../../labs/part-04/m4.4-ipc/lab1-pipe/pipe_starter.c)
 
 ### Lab 2: Shared Memory Counter
 
 Two processes or two threads mapping same shm — increment with semaphore protection.
 
-Starter: [labs/part-04/shm_starter/](../../labs/part-04/shm_starter/)
+Starter: [labs/part-04/m4.4-ipc/lab2-shared-memory/](../../labs/part-04/m4.4-ipc/lab2-shared-memory/)
 
 ### Lab 3: Ring Buffer in Shared Memory
 

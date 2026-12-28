@@ -9,7 +9,7 @@ Analyze compiler-generated assembly for a small multi-function C program. Docume
 
 ## Program (provided)
 
-Use [labs/part-06/add_regs.c](../../labs/part-06/add_regs.c) or equivalent with:
+Use [labs/part-06/m6.1-cpu-architecture/lab3-gdb-disassemble/add_regs.c](../../labs/part-06/m6.1-cpu-architecture/lab3-gdb-disassemble/add_regs.c) or equivalent with:
 
 - `int add(int a, int b)`
 - `int factorial(int n)` (recursive)

@@ -27,9 +27,9 @@ pip install --user b4   # or: sudo apt install b4
 
 | Worksheet | Module |
 |-----------|--------|
-| [11.1-patch-review-practice.md](worksheets/11.1-patch-review-practice.md) | 11.1 |
-| [11.2-upstream-submission-plan.md](worksheets/11.2-upstream-submission-plan.md) | 11.2 |
-| [11.3-contribution-execution.md](worksheets/11.3-contribution-execution.md) | 11.3 |
+| [m11.1-patch-review/11.1-patch-review-practice.md](m11.1-patch-review/11.1-patch-review-practice.md) | 11.1 |
+| [m11.2-contribution-process/11.2-upstream-submission-plan.md](m11.2-contribution-process/11.2-upstream-submission-plan.md) | 11.2 |
+| [m11.3-upstream-workflow/11.3-contribution-execution.md](m11.3-upstream-workflow/11.3-contribution-execution.md) | 11.3 |
 
 ## Checklists
 
@@ -42,5 +42,5 @@ pip install --user b4   # or: sudo apt install b4
 
 | Material | Module |
 |----------|--------|
-| [sample-patches/](sample-patches/) | 11.1 — review lab patches with intentional flaws |
-| [rebase-practice/](rebase-practice/) | 11.1 — interactive rebase exercise |
+| [m11.1-patch-review/sample-patches/](m11.1-patch-review/sample-patches/) | 11.1 — review lab patches with intentional flaws |
+| [m11.1-patch-review/lab3-rebase-practice/](m11.1-patch-review/lab3-rebase-practice/) | 11.1 — interactive rebase exercise |

@@ -27,7 +27,7 @@ Combine a written PCI driver trace with an out-of-tree `pci_driver` skeleton tha
 
 ## Part B — Code: `learn_pci_demo.ko`
 
-Based on [labs/part-09/pci-skeleton/](../../labs/part-09/pci-skeleton/):
+Based on [labs/part-09/m9.4-pci-drivers/lab3-pci-skeleton/](../../labs/part-09/m9.4-pci-drivers/lab3-pci-skeleton/):
 
 1. `pci_driver` with `.name`, `.id_table`, `.probe`, `.remove`
 2. `pci_device_id` table with **non-matching** vendor/device (e.g. `0xFFFF, 0xFFFF`) so VM load is safe
@@ -59,4 +59,4 @@ Do **not** use `PCI_ANY_ID` or match devices bound to critical VM functionality 
 
 ## Worksheet
 
-[9.4-pci-driver-trace.md](../../labs/part-09/worksheets/9.4-pci-driver-trace.md)
+[9.4-pci-driver-trace.md](../../labs/part-09/m9.4-pci-drivers/9.4-pci-driver-trace.md)

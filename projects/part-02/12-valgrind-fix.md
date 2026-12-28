@@ -9,10 +9,10 @@ Fix all memory errors in the provided leaky program. Submit a Valgrind-clean sol
 
 ## Starting Point
 
-Location: [labs/part-02/leaky/](../../labs/part-02/leaky/)
+Location: [labs/part-02/m2.5-memory-debugging/lab2-leaky/](../../labs/part-02/m2.5-memory-debugging/lab2-leaky/)
 
 ```bash
-cd labs/part-02/leaky
+cd labs/part-02/m2.5-memory-debugging/lab2-leaky
 make
 valgrind --leak-check=full --show-leak-kinds=all ./leaky
 ```

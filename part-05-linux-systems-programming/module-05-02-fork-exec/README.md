@@ -34,13 +34,13 @@ By the end of this module you will be able to:
 
 Parent and child print PID and message; observe different return values.
 
-Starter: [labs/part-05/fork_starter.c](../../labs/part-05/fork_starter.c)
+Starter: [labs/part-05/m5.2-fork-exec/lab1-fork/fork_starter.c](../../labs/part-05/m5.2-fork-exec/lab1-fork/fork_starter.c)
 
 ### Lab 2: exec ls
 
 Child runs `execvp("ls", argv)`; parent waits and prints exit code.
 
-Starter: [labs/part-05/exec_starter.c](../../labs/part-05/exec_starter.c)
+Starter: [labs/part-05/m5.2-fork-exec/lab2-exec/exec_starter.c](../../labs/part-05/m5.2-fork-exec/lab2-exec/exec_starter.c)
 
 ### Lab 3: Zombie Demo and Fix
 

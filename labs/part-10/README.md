@@ -27,10 +27,10 @@ sudo apt install -y mesa-utils vulkan-tools
 
 | Worksheet | Module |
 |-----------|--------|
-| [10.1-graphics-stack-tour.md](worksheets/10.1-graphics-stack-tour.md) | 10.1 |
-| [10.2-drm-amdgpu-tree.md](worksheets/10.2-drm-amdgpu-tree.md) | 10.2 |
-| [10.3-mesa-scheduling.md](worksheets/10.3-mesa-scheduling.md) | 10.3 |
-| [10.4-gem-ttm-tour.md](worksheets/10.4-gem-ttm-tour.md) | 10.4 |
+| [m10.1-graphics-stack/10.1-graphics-stack-tour.md](m10.1-graphics-stack/10.1-graphics-stack-tour.md) | 10.1 |
+| [m10.2-drm-amdgpu/10.2-drm-amdgpu-tree.md](m10.2-drm-amdgpu/10.2-drm-amdgpu-tree.md) | 10.2 |
+| [m10.3-mesa-scheduling/10.3-mesa-scheduling.md](m10.3-mesa-scheduling/10.3-mesa-scheduling.md) | 10.3 |
+| [m10.4-gem-ttm/10.4-gem-ttm-tour.md](m10.4-gem-ttm/10.4-gem-ttm-tour.md) | 10.4 |
 
 ## Checklists
 

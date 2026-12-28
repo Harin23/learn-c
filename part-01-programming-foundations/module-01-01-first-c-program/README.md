@@ -36,7 +36,7 @@ By the end of this module you will be able to:
 2. Compile the provided hello program:
 
    ```bash
-   cd labs/part-01
+   cd labs/part-01/m1.1-first-program/lab1-toolchain
    gcc -Wall -Wextra -std=c11 -o hello hello.c
    ./hello
    ```

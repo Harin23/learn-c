@@ -43,7 +43,7 @@ gcc -Wall -Wextra -std=c11 -c main.c -o main.o
 gcc math_utils.o main.o -o math_demo
 ```
 
-Starter: [labs/part-01/math_utils_starter/](../../labs/part-01/math_utils_starter/)
+Starter: [labs/part-01/m1.3-functions/lab1-math-utils/](../../labs/part-01/m1.3-functions/lab1-math-utils/)
 
 ### Lab 2: Makefile Build
 

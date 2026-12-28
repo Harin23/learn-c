@@ -53,4 +53,4 @@ Sources:
 
 ## Starter
 
-[labs/part-04/signal_starter.c](../../labs/part-04/signal_starter.c)
+[labs/part-04/m4.2-processes-signals/lab3-sigint/signal_starter.c](../../labs/part-04/m4.2-processes-signals/lab3-sigint/signal_starter.c)

@@ -34,19 +34,19 @@ By the end of this module you will be able to:
 
 Accept connections; echo bytes until client closes.
 
-Starter: [labs/part-05/echo_server_starter.c](../../labs/part-05/echo_server_starter.c)
+Starter: [labs/part-05/m5.5-networking/lab1-echo-server/echo_server_starter.c](../../labs/part-05/m5.5-networking/lab1-echo-server/echo_server_starter.c)
 
 ### Lab 2: TCP Client
 
 Connect to echo server; send message; print reply.
 
-Starter: [labs/part-05/echo_client_starter.c](../../labs/part-05/echo_client_starter.c)
+Starter: [labs/part-05/m5.5-networking/lab2-echo-client/echo_client_starter.c](../../labs/part-05/m5.5-networking/lab2-echo-client/echo_client_starter.c)
 
 ### Lab 3: Minimal HTTP Response
 
 Parse `GET /path HTTP/1.1` from buffer; respond with 200 and HTML body.
 
-Starter: [labs/part-05/http_parse_starter.c](../../labs/part-05/http_parse_starter.c)
+Starter: [labs/part-05/m5.5-networking/lab3-http/http_parse_starter.c](../../labs/part-05/m5.5-networking/lab3-http/http_parse_starter.c)
 
 ### Lab 4: Test with curl
 

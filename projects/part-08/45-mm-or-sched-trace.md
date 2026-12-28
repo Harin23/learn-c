@@ -19,7 +19,7 @@ Capture live kernel behavior with ftrace (or trace-cmd) and write a report conne
 
 ## Track B — Memory management
 
-1. Run a user program that `mmap`s anonymous memory (Part 6 [mmap_touch_starter.c](../../labs/part-06/mmap_touch_starter.c))
+1. Run a user program that `mmap`s anonymous memory (Part 6 [mmap_touch_starter.c](../../labs/part-06/m6.2-virtual-memory/lab3-mmap/mmap_touch_starter.c))
 2. Use ftrace function graph or tracepoint on page fault path if available, **or** correlate `/proc/pid/maps` + `/proc/pid/status` VmRSS with read-only source trace of fault handler
 3. Document page fault or RSS growth observation
 
@@ -70,7 +70,7 @@ Attach raw trace file or `trace.dat` if using trace-cmd.
 
 ## Worksheet
 
-[labs/part-08/worksheets/8.4-mm-sched-kernel-tour.md](../../labs/part-08/worksheets/8.4-mm-sched-kernel-tour.md)
+[labs/part-08/m8.4-mm-scheduling/8.4-mm-sched-kernel-tour.md](../../labs/part-08/m8.4-mm-scheduling/8.4-mm-sched-kernel-tour.md)
 
 ## Note
 

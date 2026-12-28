@@ -34,12 +34,12 @@ By the end of this module you will be able to:
 
 The provided calculator has multiple bugs (logic errors and a crash). Find and fix all bugs using GDB.
 
-Location: [labs/part-01/buggy_calc/](../../labs/part-01/buggy_calc/)
+Location: [labs/part-01/m1.5-debugging-git/lab1-buggy-calc/](../../labs/part-01/m1.5-debugging-git/lab1-buggy-calc/)
 
 Build and debug:
 
 ```bash
-cd labs/part-01/buggy_calc
+cd labs/part-01/m1.5-debugging-git/lab1-buggy-calc
 make
 gdb ./calc
 ```

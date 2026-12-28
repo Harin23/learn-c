@@ -16,7 +16,7 @@ Choose a real user-space C project and produce a structured exploration report t
 | busybox | one applet (e.g. `true`, `echo`) |
 | toybox | one command |
 
-**Alternative:** [mini-util](../../labs/part-07/mini-util/) `mu-wc` if bandwidth/time limited — note in report.
+**Alternative:** [mini-util](../../labs/part-07/m7.1-navigating-repos/lab2-mini-util/) `mu-wc` if bandwidth/time limited — note in report.
 
 ## Deliverable: `ARCHAEOLOGY.md`
 
@@ -65,4 +65,4 @@ One thing that was non-obvious; one question you'd ask maintainers.
 
 ## Worksheet
 
-Start with [7.1-mini-util-orientation.md](../../labs/part-07/worksheets/7.1-mini-util-orientation.md) for practice.
+Start with [7.1-mini-util-orientation.md](../../labs/part-07/m7.1-navigating-repos/7.1-mini-util-orientation.md) for practice.

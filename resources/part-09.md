@@ -35,7 +35,7 @@ ls /proc/modules
 
 ```bash
 export KERNEL_SRC="$HOME/src/linux"
-cd labs/part-09/hello-lkm   # or your project dir
+cd labs/part-09/m9.1-loadable-modules/lab3-hello-lkm   # or your project dir
 make
 sudo insmod hello_lkm.ko     # in VM only
 dmesg | tail

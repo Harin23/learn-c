@@ -22,10 +22,10 @@ check_cmd() {
 
 echo "=== Part 10 lab assets ==="
 for f in \
-	"$LABS/worksheets/10.1-graphics-stack-tour.md" \
-	"$LABS/worksheets/10.2-drm-amdgpu-tree.md" \
-	"$LABS/worksheets/10.3-mesa-scheduling.md" \
-	"$LABS/worksheets/10.4-gem-ttm-tour.md" \
+	"$LABS/m10.1-graphics-stack/10.1-graphics-stack-tour.md" \
+	"$LABS/m10.2-drm-amdgpu/10.2-drm-amdgpu-tree.md" \
+	"$LABS/m10.3-mesa-scheduling/10.3-mesa-scheduling.md" \
+	"$LABS/m10.4-gem-ttm/10.4-gem-ttm-tour.md" \
 	"$LABS/checklists/graphics-trace-checklist.md"
 do
 	if [ -f "$f" ]; then

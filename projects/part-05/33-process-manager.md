@@ -55,4 +55,4 @@ Passing this project (≥80 points) plus Projects 27–32 completes Part 5.
 
 ## Starter
 
-Combine [proc_stat_starter.c](../../labs/part-04/proc_stat_starter.c) patterns with [fork_starter.c](../../labs/part-05/fork_starter.c)
+Combine [proc_stat_starter.c](../../labs/part-04/m4.2-processes-signals/lab2-proc-stat/proc_stat_starter.c) patterns with [fork_starter.c](../../labs/part-05/m5.2-fork-exec/lab1-fork/fork_starter.c)

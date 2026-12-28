@@ -24,7 +24,7 @@ Each lab's first lines are quoted from the module brief. Items marked *(practice
 
 > The provided program leaks memory, double-frees, and has a use-after-free. Fix all issues until Valgrind reports **0 errors, 0 leaks**.
 
-Location: [../leaky/](../leaky/). Don't open `BUGS.md` yet. This lab *is* Project 12, so the rubric and `REPORT.md` are in the [project spec](../../../projects/part-02/12-valgrind-fix.md).
+Location: [lab2-leaky/](lab2-leaky/). Don't open `BUGS.md` yet. This lab *is* Project 12, so the rubric and `REPORT.md` are in the [project spec](../../../projects/part-02/12-valgrind-fix.md).
 
 - [ ] Built and ran **once without Valgrind** with the test input (`printf 'Alice\nBob\nCarol\n' | ./leaky`). Recorded what happened
 - [ ] First Valgrind run saved to a file: `valgrind --leak-check=full --show-leak-kinds=all --log-file=before.txt ./leaky < names.txt`
@@ -37,7 +37,7 @@ Location: [../leaky/](../leaky/). Don't open `BUGS.md` yet. This lab *is* Projec
 ## Lab 3: GDB Watchpoint
 
 > Set a hardware watchpoint on a heap variable that gets corrupted. Find the write that overruns a buffer.
-> Starter discussion in [buffer_overflow_demo.c](../buffer_overflow_demo.c)
+> Starter discussion in [buffer_overflow_demo.c](lab3-watchpoint/buffer_overflow_demo.c)
 
 - [ ] **Run the demo as provided first, with input longer than 7 characters.** I ran it with 30 `A`s and **the guard was not corrupted**: its `fgets(buf, sizeof(buf), stdin)` is bounded and only stores 7 characters. The comment calling it an "unbounded read" is wrong. So the demo as provided has nothing for the watchpoint to catch
 - [ ] Make a version that really overruns, **on the heap** as the lab says: for example a `malloc`'d struct with a `char` array followed by an `int`, filled by a copy loop with a bad bound (notes §4 shows the method on a different struct)

@@ -39,7 +39,7 @@ Check `malloc` return value before use.
 
 Start with capacity 4. Read integers until EOF, doubling capacity with `realloc` when full. Print count and sum. Free at end.
 
-Starter: [labs/part-02/grow_array_starter.c](../../labs/part-02/grow_array_starter.c)
+Starter: [labs/part-02/m2.2-dynamic-memory/lab2-grow-array/grow_array_starter.c](../../labs/part-02/m2.2-dynamic-memory/lab2-grow-array/grow_array_starter.c)
 
 ### Lab 3: strdup Pattern
 

@@ -17,17 +17,17 @@ for f in \
 	"$LABS/configs/learn-c-modules.config" \
 	"$LABS/checklists/module-vm-safety-checklist.md" \
 	"$LABS/checklists/lkm-review-checklist.md" \
-	"$LABS/worksheets/9.1-lkm-build-load.md" \
-	"$LABS/worksheets/9.2-chardev-walkthrough.md" \
-	"$LABS/worksheets/9.3-sysfs-tour.md" \
-	"$LABS/worksheets/9.4-pci-driver-trace.md" \
-	"$LABS/worksheets/9.5-irq-mmio-scavenger.md" \
-	"$LABS/hello-lkm/Makefile" \
-	"$LABS/hello-lkm/hello_lkm.c" \
-	"$LABS/chardev-buffer/Makefile" \
-	"$LABS/pci-skeleton/learn_pci_demo.c" \
-	"$LABS/user-tools/test_read.c" \
-	"$LABS/user-tools/test_write.c"
+	"$LABS/m9.1-loadable-modules/9.1-lkm-build-load.md" \
+	"$LABS/m9.2-character-devices/9.2-chardev-walkthrough.md" \
+	"$LABS/m9.3-sysfs-procfs/9.3-sysfs-tour.md" \
+	"$LABS/m9.4-pci-drivers/9.4-pci-driver-trace.md" \
+	"$LABS/m9.5-hardware-interfaces/9.5-irq-mmio-scavenger.md" \
+	"$LABS/m9.1-loadable-modules/lab3-hello-lkm/Makefile" \
+	"$LABS/m9.1-loadable-modules/lab3-hello-lkm/hello_lkm.c" \
+	"$LABS/m9.2-character-devices/lab3-chardev-buffer/Makefile" \
+	"$LABS/m9.4-pci-drivers/lab3-pci-skeleton/learn_pci_demo.c" \
+	"$LABS/m9.2-character-devices/user-tools/test_read.c" \
+	"$LABS/m9.2-character-devices/user-tools/test_write.c"
 do
 	if [ -f "$f" ]; then
 		ok "present $(basename "$f")"
@@ -41,13 +41,13 @@ echo "=== User-space test tools compile ==="
 TMPDIR="$(mktemp -d)"
 trap 'rm -rf "$TMPDIR"' EXIT
 
-if gcc -Wall -Wextra -std=c11 -o "$TMPDIR/test_read" "$LABS/user-tools/test_read.c" 2>/dev/null; then
+if gcc -Wall -Wextra -std=c11 -o "$TMPDIR/test_read" "$LABS/m9.2-character-devices/user-tools/test_read.c" 2>/dev/null; then
 	ok "test_read.c compiles"
 else
 	fail "test_read.c compile failed"
 fi
 
-if gcc -Wall -Wextra -std=c11 -o "$TMPDIR/test_write" "$LABS/user-tools/test_write.c" 2>/dev/null; then
+if gcc -Wall -Wextra -std=c11 -o "$TMPDIR/test_write" "$LABS/m9.2-character-devices/user-tools/test_write.c" 2>/dev/null; then
 	ok "test_write.c compiles"
 else
 	fail "test_write.c compile failed"
@@ -69,9 +69,9 @@ echo ""
 echo "=== Kernel source (optional module build) ==="
 if [ -n "${KERNEL_SRC:-}" ] && [ -f "$KERNEL_SRC/Makefile" ]; then
 	ok "KERNEL_SRC=$KERNEL_SRC"
-	if make -C "$KERNEL_SRC" M="$LABS/hello-lkm" modules >/dev/null 2>&1; then
+	if make -C "$KERNEL_SRC" M="$LABS/m9.1-loadable-modules/lab3-hello-lkm" modules >/dev/null 2>&1; then
 		ok "hello-lkm builds against KERNEL_SRC"
-		make -C "$KERNEL_SRC" M="$LABS/hello-lkm" clean >/dev/null 2>&1 || true
+		make -C "$KERNEL_SRC" M="$LABS/m9.1-loadable-modules/lab3-hello-lkm" clean >/dev/null 2>&1 || true
 	else
 		warn "hello-lkm build failed — check KERNEL_SRC and Part 8 tree"
 	fi

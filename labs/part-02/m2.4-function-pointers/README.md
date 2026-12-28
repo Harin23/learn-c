@@ -10,7 +10,7 @@ Each lab's first lines are quoted from the module brief. Items marked *(practice
 
 > Define `typedef int (*BinOp)(int, int)` and implement `add`, `sub`, `mul`, `safe_div`. Select operation via function pointer array.
 
-Starter: [fn_ptr_calc_starter.c](../fn_ptr_calc_starter.c)
+Starter: [fn_ptr_calc_starter.c](lab1-fn-ptr-calc/fn_ptr_calc_starter.c)
 
 - [ ] `ops[]` filled in. All four choices give the right answer for `a = 20, b = 4`
 - [ ] The bounds check before `ops[choice](a, b)` stays. Try `choice = 4` and `-1`

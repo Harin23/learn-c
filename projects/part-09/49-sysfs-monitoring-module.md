@@ -5,7 +5,7 @@
 
 ## Description
 
-Extend your Project 48 char device module (or rebuild from [sysfs-stats starter](../../labs/part-09/sysfs-stats/)) to expose read-only statistics and one read-write tunable via sysfs.
+Extend your Project 48 char device module (or rebuild from [sysfs-stats starter](../../labs/part-09/m9.3-sysfs-procfs/lab3-sysfs-stats/)) to expose read-only statistics and one read-write tunable via sysfs.
 
 ## Requirements
 
@@ -44,4 +44,4 @@ Extend your Project 48 char device module (or rebuild from [sysfs-stats starter]
 
 ## Worksheet
 
-[9.3-sysfs-tour.md](../../labs/part-09/worksheets/9.3-sysfs-tour.md)
+[9.3-sysfs-tour.md](../../labs/part-09/m9.3-sysfs-procfs/9.3-sysfs-tour.md)

@@ -9,7 +9,7 @@ Every example and output below was compiled and run with GCC 15.2 (`-std=c23 -Wa
 | Project 6 needs | Done in |
 |---|---|
 | `int c` + `fgetc`/`getchar` loop until `EOF` | CSV lab (draining an overlong line), Lab 1.2 line counter |
-| A flag that remembers "where am I" between iterations | Lab 3 state machine ([notes](../../labs/part-01/enum_state_machine/notes.md)) |
+| A flag that remembers "where am I" between iterations | Lab 3 state machine ([notes](../../labs/part-01/m1.4-arrays-structs/lab3-enum-state-machine/notes.md)) |
 | Testing with redirected input (`./prog < file`) | Project 5 ([notes](05-notes.md)) |
 
 ---
@@ -154,10 +154,10 @@ Since the spec says "total bytes", one `chars++` per `fgetc` call is the right m
 Test files (ran `wc`):
 
 ```
-$ wc labs/part-01/testdata/simple.txt
- 2  8 39 labs/part-01/testdata/simple.txt
-$ wc labs/part-01/testdata/multiline.txt
- 5 11 57 labs/part-01/testdata/multiline.txt
+$ wc labs/part-01/m1.4-arrays-structs/project6-word-counter/testdata/simple.txt
+ 2  8 39 labs/part-01/m1.4-arrays-structs/project6-word-counter/testdata/simple.txt
+$ wc labs/part-01/m1.4-arrays-structs/project6-word-counter/testdata/multiline.txt
+ 5 11 57 labs/part-01/m1.4-arrays-structs/project6-word-counter/testdata/multiline.txt
 ```
 
 `multiline.txt` has a blank line in the middle, which counts as a line but adds no words. Make a few files of your own from the table above too.
@@ -178,7 +178,7 @@ The rubric only checks the **numbers** (`wc -l`, `-w`, `-c`), so a fixed `printf
 Because the spacing may differ, compare the numbers only. `awk` re-prints the fields with single spaces:
 
 ```bash
-f=labs/part-01/testdata/simple.txt
+f=labs/part-01/m1.4-arrays-structs/project6-word-counter/testdata/simple.txt
 diff <(./wc_clone "$f" | awk '{print $1,$2,$3}') <(wc "$f" | awk '{print $1,$2,$3}') && echo SAME
 ```
 

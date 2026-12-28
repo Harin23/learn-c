@@ -10,8 +10,8 @@ Extend the hello LKM lab into a complete module with a tunable integer parameter
 ## Prerequisites
 
 - VM kernel with `CONFIG_MODULES=y`
-- [labs/part-09/hello-lkm/](../../labs/part-09/hello-lkm/) completed or used as base
-- Worksheet [9.1-lkm-build-load.md](../../labs/part-09/worksheets/9.1-lkm-build-load.md)
+- [labs/part-09/m9.1-loadable-modules/lab3-hello-lkm/](../../labs/part-09/m9.1-loadable-modules/lab3-hello-lkm/) completed or used as base
+- Worksheet [9.1-lkm-build-load.md](../../labs/part-09/m9.1-loadable-modules/9.1-lkm-build-load.md)
 
 ## Requirements
 

@@ -9,22 +9,22 @@ Review two provided sample patches with constructive, prioritized feedback. Docu
 
 ## Prerequisites
 
-- Worksheet [11.1-patch-review-practice.md](../../labs/part-11/worksheets/11.1-patch-review-practice.md)
-- Sample patches in [labs/part-11/sample-patches/](../../labs/part-11/sample-patches/)
-- Rebase exercise from [rebase-practice/setup.sh](../../labs/part-11/rebase-practice/setup.sh)
+- Worksheet [11.1-patch-review-practice.md](../../labs/part-11/m11.1-patch-review/11.1-patch-review-practice.md)
+- Sample patches in [labs/part-11/m11.1-patch-review/sample-patches/](../../labs/part-11/m11.1-patch-review/sample-patches/)
+- Rebase exercise from [rebase-practice/setup.sh](../../labs/part-11/m11.1-patch-review/lab3-rebase-practice/setup.sh)
 
 ## Deliverable: `PATCH_REVIEW_NOTES.md`
 
 ### 1. Sample patch A review
 
-Review [01-mini-util-style-bug.patch](../../labs/part-11/sample-patches/01-mini-util-style-bug.patch)
+Review [01-mini-util-style-bug.patch](../../labs/part-11/m11.1-patch-review/sample-patches/01-mini-util-style-bug.patch)
 
 - Minimum **3 actionable comments** with severity (must-fix / nit / question)
 - One paragraph: would you accept this patch as-is? Why or why not?
 
 ### 2. Sample patch B review
 
-Review [02-kernel-doc-nits.patch](../../labs/part-11/sample-patches/02-kernel-doc-nits.patch)
+Review [02-kernel-doc-nits.patch](../../labs/part-11/m11.1-patch-review/sample-patches/02-kernel-doc-nits.patch)
 
 - Minimum **3 actionable comments** with severity
 - One paragraph: what would you ask the author to revise before sending upstream?

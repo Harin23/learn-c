@@ -34,13 +34,13 @@ By the end of this module you will be able to:
 
 Write `reverse_string(char *s)` using index-based swapping only (no pointer arithmetic required). Test with odd- and even-length strings.
 
-Starter: [labs/part-01/reverse_string_starter.c](../../labs/part-01/reverse_string_starter.c)
+Starter: [labs/part-01/m1.4-arrays-structs/lab1-reverse-string/reverse_string_starter.c](../../labs/part-01/m1.4-arrays-structs/lab1-reverse-string/reverse_string_starter.c)
 
 ### Lab 2: CSV Line Parser
 
 Parse a line like `Alice,28,Engineer` into a `Person` struct with `name`, `age`, and `title` fields. Handle fields with a fixed maximum name length.
 
-Test data: [labs/part-01/sample_contacts.csv](../../labs/part-01/sample_contacts.csv)
+Test data: [labs/part-01/m1.4-arrays-structs/lab2-csv-parser/sample_contacts.csv](../../labs/part-01/m1.4-arrays-structs/lab2-csv-parser/sample_contacts.csv)
 
 ### Lab 3: Enum State Machine
 

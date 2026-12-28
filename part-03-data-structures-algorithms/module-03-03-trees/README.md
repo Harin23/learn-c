@@ -37,7 +37,7 @@ On paper, insert keys `5, 3, 7, 1, 4, 6, 8` into a BST. Write in-order traversal
 
 Implement recursive in-order, pre-order, post-order on the starter tree.
 
-Starter: [labs/part-03/bst_starter/](../../labs/part-03/bst_starter/)
+Starter: [labs/part-03/m3.3-trees/lab2-bst/](../../labs/part-03/m3.3-trees/lab2-bst/)
 
 ### Lab 3: Tree Height
 

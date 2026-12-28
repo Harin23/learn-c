@@ -50,7 +50,7 @@ Classify each mapping into:
 
 ## Starter
 
-[labs/part-06/maps_parser_starter.c](../../labs/part-06/maps_parser_starter.c)
+[labs/part-06/m6.2-virtual-memory/lab2-maps-parser/maps_parser_starter.c](../../labs/part-06/m6.2-virtual-memory/lab2-maps-parser/maps_parser_starter.c)
 
 ## Extension (Optional)
 

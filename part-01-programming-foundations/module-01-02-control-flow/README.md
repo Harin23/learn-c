@@ -46,7 +46,7 @@ Write a function `read_int_in_range(int min, int max, int *out)` that repeatedly
 
 Write a program that counts lines in a text file passed as a command-line argument. Use `fgets` in a loop. Compare your count to `wc -l` on a test file.
 
-Starter: [labs/part-01/line_counter_starter.c](../../labs/part-01/line_counter_starter.c)
+Starter: [labs/part-01/m1.2-control-flow/lab3-line-counter/line_counter_starter.c](../../labs/part-01/m1.2-control-flow/lab3-line-counter/line_counter_starter.c)
 
 ## Mini-Projects
 

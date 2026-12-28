@@ -32,7 +32,7 @@ By the end of this module you will be able to:
 
 ### Lab 1: Coding Style Worksheet
 
-Fix deliberately bad patch hunks in [labs/part-08/worksheets/8.3-coding-style-lab.md](../../labs/part-08/worksheets/8.3-coding-style-lab.md) (paper exercise; no compile required).
+Fix deliberately bad patch hunks in [labs/part-08/m8.3-subsystems-apis/8.3-coding-style-lab.md](../../labs/part-08/m8.3-subsystems-apis/8.3-coding-style-lab.md) (paper exercise; no compile required).
 
 ### Lab 2: Add Guarded Debug Printk
 

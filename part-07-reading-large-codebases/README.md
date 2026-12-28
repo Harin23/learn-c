@@ -52,4 +52,4 @@ See [resources/part-07.md](../resources/part-07.md) for the canonical reading li
 | 40 | Kernel subsystem trace | 7.2 | [40-kernel-subsystem-trace.md](../projects/part-07/40-kernel-subsystem-trace.md) |
 | 41 | Small patch submission | 7.3 | [41-small-patch-submission.md](../projects/part-07/41-small-patch-submission.md) |
 
-Practice repository for Project 41: [labs/part-07/mini-util/](../../labs/part-07/mini-util/)
+Practice repository for Project 41: [labs/part-07/m7.1-navigating-repos/lab2-mini-util/](../labs/part-07/m7.1-navigating-repos/lab2-mini-util/)

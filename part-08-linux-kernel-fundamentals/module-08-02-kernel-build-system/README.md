@@ -45,7 +45,7 @@ Adjust tag to match resources file.
 
 ### Lab 2: Kbuild Tour
 
-Worksheet: [labs/part-08/worksheets/8.2-kbuild-tour.md](../../labs/part-08/worksheets/8.2-kbuild-tour.md)
+Worksheet: [labs/part-08/m8.2-kernel-build/8.2-kbuild-tour.md](../../labs/part-08/m8.2-kernel-build/8.2-kbuild-tour.md)
 
 Trace one `CONFIG_FTRACE` (or similar) from Kconfig → `.config` → Makefile.
 

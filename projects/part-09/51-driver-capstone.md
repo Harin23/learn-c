@@ -56,4 +56,4 @@ Complete [Module 9.5 oral checklist](../../part-09-kernel-modules-drivers/module
 
 ## Worksheet
 
-[9.5-irq-mmio-scavenger.md](../../labs/part-09/worksheets/9.5-irq-mmio-scavenger.md)
+[9.5-irq-mmio-scavenger.md](../../labs/part-09/m9.5-hardware-interfaces/9.5-irq-mmio-scavenger.md)

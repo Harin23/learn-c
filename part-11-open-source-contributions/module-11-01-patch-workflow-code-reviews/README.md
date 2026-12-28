@@ -33,19 +33,19 @@ By the end of this module you will be able to:
 
 ### Lab 1: Review Sample Patch A
 
-Review [labs/part-11/sample-patches/01-mini-util-style-bug.patch](../../labs/part-11/sample-patches/01-mini-util-style-bug.patch) — user-space style patch with intentional flaws. Write ≥3 actionable comments.
+Review [labs/part-11/m11.1-patch-review/sample-patches/01-mini-util-style-bug.patch](../../labs/part-11/m11.1-patch-review/sample-patches/01-mini-util-style-bug.patch) — user-space style patch with intentional flaws. Write ≥3 actionable comments.
 
 ### Lab 2: Review Sample Patch B
 
-Review [labs/part-11/sample-patches/02-kernel-doc-nits.patch](../../labs/part-11/sample-patches/02-kernel-doc-nits.patch) — kernel doc patch with intentional style issues. Write ≥3 actionable comments.
+Review [labs/part-11/m11.1-patch-review/sample-patches/02-kernel-doc-nits.patch](../../labs/part-11/m11.1-patch-review/sample-patches/02-kernel-doc-nits.patch) — kernel doc patch with intentional style issues. Write ≥3 actionable comments.
 
 ### Lab 3: Interactive Rebase Practice
 
-Run [labs/part-11/rebase-practice/setup.sh](../../labs/part-11/rebase-practice/setup.sh) and reduce three commits to two using `git rebase -i`.
+Run [labs/part-11/m11.1-patch-review/lab3-rebase-practice/setup.sh](../../labs/part-11/m11.1-patch-review/lab3-rebase-practice/setup.sh) and reduce three commits to two using `git rebase -i`.
 
 ### Lab 4: Review Worksheet
 
-Worksheet: [labs/part-11/worksheets/11.1-patch-review-practice.md](../../labs/part-11/worksheets/11.1-patch-review-practice.md)
+Worksheet: [labs/part-11/m11.1-patch-review/11.1-patch-review-practice.md](../../labs/part-11/m11.1-patch-review/11.1-patch-review-practice.md)
 
 ## Module Report
 

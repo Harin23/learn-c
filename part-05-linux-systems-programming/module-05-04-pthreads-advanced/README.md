@@ -34,7 +34,7 @@ By the end of this module you will be able to:
 
 Main produces jobs; one worker waits on cond; processes and loops.
 
-Starter: [labs/part-05/condvar_starter.c](../../labs/part-05/condvar_starter.c)
+Starter: [labs/part-05/m5.4-pthreads-advanced/lab1-condvar/condvar_starter.c](../../labs/part-05/m5.4-pthreads-advanced/lab1-condvar/condvar_starter.c)
 
 ### Lab 2: Bounded Queue with Mutex + Cond
 
@@ -44,7 +44,7 @@ Multiple producers/consumers in-process (Part 4 ring buffer + cond vars).
 
 Complete starter with `tpool_submit` and `tpool_shutdown`.
 
-Starter: [labs/part-05/tpool_starter/](../../labs/part-05/tpool_starter/)
+Starter: [labs/part-05/m5.4-pthreads-advanced/lab3-thread-pool/](../../labs/part-05/m5.4-pthreads-advanced/lab3-thread-pool/)
 
 ### Lab 4: Benchmark Pool vs Per-Task Thread
 

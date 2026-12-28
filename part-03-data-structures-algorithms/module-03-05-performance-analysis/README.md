@@ -34,7 +34,7 @@ By the end of this module you will be able to:
 
 Write a program that times a busy loop using `clock_gettime`. Link with `-lrt` if needed on older systems (glibc 2.17+ often has it in libc).
 
-Starter: [labs/part-03/timing_starter.c](../../labs/part-03/timing_starter.c)
+Starter: [labs/part-03/m3.5-performance/lab1-timing/timing_starter.c](../../labs/part-03/m3.5-performance/lab1-timing/timing_starter.c)
 
 ### Lab 2: O(n²) vs O(n log n) Crossover
 

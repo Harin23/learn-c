@@ -27,19 +27,19 @@ Produces `.ko` in the same directory. Copy to VM and `sudo insmod module.ko`.
 | Path | Purpose |
 |------|---------|
 | [configs/learn-c-modules.config](configs/learn-c-modules.config) | CONFIG_MODULES fragment |
-| [hello-lkm/](hello-lkm/) | Basic LKM starter |
-| [chardev-buffer/](chardev-buffer/) | Circular buffer char device |
-| [sysfs-stats/](sysfs-stats/) | Char dev + sysfs stats skeleton |
-| [pci-skeleton/](pci-skeleton/) | PCI driver registration skeleton |
-| [user-tools/](user-tools/) | User-space test programs |
-| [worksheets/](worksheets/) | Module 9.1–9.5 |
+| [m9.1-loadable-modules/lab3-hello-lkm/](m9.1-loadable-modules/lab3-hello-lkm/) | Basic LKM starter |
+| [m9.2-character-devices/lab3-chardev-buffer/](m9.2-character-devices/lab3-chardev-buffer/) | Circular buffer char device |
+| [m9.3-sysfs-procfs/lab3-sysfs-stats/](m9.3-sysfs-procfs/lab3-sysfs-stats/) | Char dev + sysfs stats skeleton |
+| [m9.4-pci-drivers/lab3-pci-skeleton/](m9.4-pci-drivers/lab3-pci-skeleton/) | PCI driver registration skeleton |
+| [m9.2-character-devices/user-tools/](m9.2-character-devices/user-tools/) | User-space test programs |
+| `m9.N-*/` | One folder per module: worksheet and starter code |
 | [checklists/](checklists/) | VM safety and LKM review |
 
 ## User-Space Test Tools
 
 ```bash
-gcc -Wall -Wextra -std=c11 -o test_read user-tools/test_read.c
-gcc -Wall -Wextra -std=c11 -o test_write user-tools/test_write.c
+gcc -Wall -Wextra -std=c11 -o test_read m9.2-character-devices/user-tools/test_read.c
+gcc -Wall -Wextra -std=c11 -o test_write m9.2-character-devices/user-tools/test_write.c
 ```
 
 ## Safety

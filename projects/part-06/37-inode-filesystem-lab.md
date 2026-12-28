@@ -46,7 +46,7 @@ Implement `fstat` in C using `stat(2)` and `lstat(2)` for symlinks.
 
 ## Starter
 
-[labs/part-06/fstat_starter.c](../../labs/part-06/fstat_starter.c)
+[labs/part-06/m6.4-filesystems/project37-inode-lab/fstat_starter.c](../../labs/part-06/m6.4-filesystems/project37-inode-lab/fstat_starter.c)
 
 ## Safety
 

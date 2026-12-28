@@ -62,7 +62,7 @@ Projects 42–46 complete Part 8. Part 9 requires [Part 8 exit gate](../../part-
 
 ## Worksheet
 
-[labs/part-08/worksheets/8.5-locking-scavenger-hunt.md](../../labs/part-08/worksheets/8.5-locking-scavenger-hunt.md)
+[labs/part-08/m8.5-synchronization/8.5-locking-scavenger-hunt.md](../../labs/part-08/m8.5-synchronization/8.5-locking-scavenger-hunt.md)
 
 ## Oral checklist
 

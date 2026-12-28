@@ -34,19 +34,19 @@ By the end of this module you will be able to:
 
 Implement iterative `binary_search(const int *arr, size_t n, int target)` returning index or -1.
 
-Starter: [labs/part-03/binary_search_starter.c](../../labs/part-03/binary_search_starter.c)
+Starter: [labs/part-03/m3.4-algorithms/lab1-binary-search/binary_search_starter.c](../../labs/part-03/m3.4-algorithms/lab1-binary-search/binary_search_starter.c)
 
 ### Lab 2: Insertion Sort
 
 Implement in-place insertion sort. Trace on paper for `{5, 2, 4, 1}`.
 
-Starter: [labs/part-03/insertion_sort_starter.c](../../labs/part-03/insertion_sort_starter.c)
+Starter: [labs/part-03/m3.4-algorithms/lab2-insertion-sort/insertion_sort_starter.c](../../labs/part-03/m3.4-algorithms/lab2-insertion-sort/insertion_sort_starter.c)
 
 ### Lab 3: Merge Sort
 
 Implement merge sort on `int` arrays using temporary buffer. Compare to insertion sort on 10,000 random ints (informal timing).
 
-Starter: [labs/part-03/merge_sort_starter/](../../labs/part-03/merge_sort_starter/)
+Starter: [labs/part-03/m3.4-algorithms/lab3-merge-sort/](../../labs/part-03/m3.4-algorithms/lab3-merge-sort/)
 
 ### Lab 4: Algorithm Design Exercise
 

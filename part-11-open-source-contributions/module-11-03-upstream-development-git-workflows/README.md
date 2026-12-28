@@ -55,7 +55,7 @@ Apply [labs/part-11/checklists/upstream-submission-checklist.md](../../labs/part
 
 ### Lab 4: Contribution Worksheet
 
-Worksheet: [labs/part-11/worksheets/11.3-contribution-execution.md](../../labs/part-11/worksheets/11.3-contribution-execution.md)
+Worksheet: [labs/part-11/m11.3-upstream-workflow/11.3-contribution-execution.md](../../labs/part-11/m11.3-upstream-workflow/11.3-contribution-execution.md)
 
 ## Capstone — Project 52 Part B
 

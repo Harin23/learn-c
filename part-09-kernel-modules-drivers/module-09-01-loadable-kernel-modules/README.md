@@ -50,11 +50,11 @@ Browse `$KERNEL_SRC/samples/` — pick one small sample Makefile and read how it
 
 ### Lab 3: Build and Load hello-lkm
 
-Complete [labs/part-09/hello-lkm/](../../labs/part-09/hello-lkm/) starter; copy `.ko` to VM; `sudo insmod hello_lkm.ko`; check `dmesg`; `sudo rmmod hello_lkm`.
+Complete [labs/part-09/m9.1-loadable-modules/lab3-hello-lkm/](../../labs/part-09/m9.1-loadable-modules/lab3-hello-lkm/) starter; copy `.ko` to VM; `sudo insmod hello_lkm.ko`; check `dmesg`; `sudo rmmod hello_lkm`.
 
 ### Lab 4: insmod Path Worksheet
 
-Worksheet: [labs/part-09/worksheets/9.1-lkm-build-load.md](../../labs/part-09/worksheets/9.1-lkm-build-load.md)
+Worksheet: [labs/part-09/m9.1-loadable-modules/9.1-lkm-build-load.md](../../labs/part-09/m9.1-loadable-modules/9.1-lkm-build-load.md)
 
 ## Mini-Project
 

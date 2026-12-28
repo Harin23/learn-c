@@ -32,7 +32,7 @@ By the end of this module you will be able to:
 
 ### Lab 1: GEM/TTM Source Tour
 
-Worksheet: [labs/part-10/worksheets/10.4-gem-ttm-tour.md](../../labs/part-10/worksheets/10.4-gem-ttm-tour.md)
+Worksheet: [labs/part-10/m10.4-gem-ttm/10.4-gem-ttm-tour.md](../../labs/part-10/m10.4-gem-ttm/10.4-gem-ttm-tour.md)
 
 Locate six symbols/files in `$KERNEL_SRC` (e.g. `amdgpu_gem_*`, `ttm_bo_*`).
 
